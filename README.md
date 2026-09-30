@@ -8,5 +8,6 @@ This repo is the **reference**: it shows what your `python-101` folder should lo
 
 - [Lesson 0: Set up your laptop](lessons/00-setup.md)
 - [Lesson 1: Hello world](lessons/01-hello-world.md)
+- [Lesson 2: Variables and input](lessons/02-variables-and-input.md)
 
 More lessons are coming.

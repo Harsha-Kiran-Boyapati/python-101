@@ -77,4 +77,4 @@ The terminal running Jupyter Notebook was closed. Open a new terminal, run the t
 
 ---
 
-Next: Lesson 2
+Next: [Lesson 2: Variables and input](02-variables-and-input.md)
