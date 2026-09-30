@@ -6,7 +6,7 @@ Run your first code in a notebook and make the computer print a message you wrot
 
 A **notebook** is a page made of **cells**. You type code into a cell, press **Ctrl + Enter** (**Cmd + Enter** on a Mac) to run it, and the answer appears right below.
 
-`print` is an instruction that shows something on the screen. The thing you want shown goes inside the brackets. Text goes inside quotes, so Python knows it is text and not an instruction.
+`print` is a **function**: a named piece of code that does one job. This one shows something on the screen. The thing you want shown goes inside the brackets. Text goes inside quotes, so Python knows it is text and not code.
 
 ## Start Jupyter Notebook
 
