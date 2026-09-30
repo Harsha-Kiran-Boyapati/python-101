@@ -1212,16 +1212,15 @@ wheels = [
 name = "python-101"
 version = "0.1.0"
 source = { virtual = "." }
-
-[package.dev-dependencies]
-dev = [
+dependencies = [
     { name = "notebook" },
 ]
 
 [package.metadata]
+requires-dist = [{ name = "notebook", specifier = ">=7.6.3" }]
 
 [package.metadata.requires-dev]
-dev = [{ name = "notebook", specifier = ">=7.6.3" }]
+dev = []
 
 [[package]]
 name = "python-dateutil"
