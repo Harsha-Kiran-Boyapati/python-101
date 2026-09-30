@@ -78,7 +78,7 @@ If `code .` says it isn't found, open VS Code yourself, choose **File → Open F
 Now make two folders inside it. In VS Code's file list on the left, click the **New Folder** button and name the first one `syntax`. Make another one called `apps`.
 
 - `syntax` is for notebooks where you *try things*.
-- `apps` is for programs you'll *run again*. You'll use it from day 4.
+- `apps` is for programs you'll *run again*.
 
 ## Step 5: Your first notebook
 
