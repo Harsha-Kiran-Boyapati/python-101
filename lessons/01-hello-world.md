@@ -4,7 +4,7 @@ Run your first code in a notebook and make the computer print a message you wrot
 
 ## The idea
 
-A **notebook** is a page made of **cells**. You type code into a cell, press **Shift + Enter** to run it, and the answer appears right below.
+A **notebook** is a page made of **cells**. You type code into a cell, press **Ctrl + Enter** (**Cmd + Enter** on a Mac) to run it, and the answer appears right below.
 
 `print` is an instruction that shows something on the screen. The thing you want shown goes inside the brackets. Text goes inside quotes, so Python knows it is text and not an instruction.
 
@@ -35,15 +35,15 @@ Click in the first cell and type:
 2 + 2
 ```
 
-Press **Shift + Enter**. Below the cell you see `4`. A new empty cell appears under it.
+Press **Ctrl + Enter** (**Cmd + Enter** on a Mac). Below the cell you see `4`.
 
-In that new cell, type:
+Click the **+** button in the toolbar to add a new cell below, click in it, and type:
 
 ```python
 print("Hello, world")
 ```
 
-Press **Shift + Enter**. Below the cell you see `Hello, world`.
+Press **Ctrl + Enter** (**Cmd + Enter** on a Mac). Below the cell you see `Hello, world`.
 
 ## Build it
 
