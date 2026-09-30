@@ -13,7 +13,7 @@ A **notebook** is a page made of **cells**. You type code into a cell, press **C
 
    ```bash
    cd python-101
-   uv run --with notebook jupyter notebook
+   uv run jupyter notebook
    ```
 
 3. Your web browser opens with a list of the files in your `python-101` folder. If it doesn't open, copy the link that starts with `http://localhost` from the terminal into your browser.

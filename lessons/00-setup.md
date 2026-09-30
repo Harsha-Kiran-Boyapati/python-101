@@ -62,6 +62,7 @@ In the terminal, type these lines one at a time, pressing Enter after each:
 ```bash
 uv init --bare python-101
 cd python-101
+uv add notebook
 code .
 ```
 
@@ -69,6 +70,7 @@ What each line does:
 
 - `uv init --bare python-101` makes a new folder called `python-101` for your work.
 - `cd python-101` moves you into that folder.
+- `uv add notebook` adds Jupyter Notebook to your project. This takes a while the first time.
 - `code .` opens the folder in VS Code.
 
 If `code .` says it isn't found, open VS Code yourself, choose **File → Open Folder**, and pick the `python-101` folder.
@@ -79,10 +81,10 @@ If `code .` says it isn't found, open VS Code yourself, choose **File → Open F
 2. Type:
 
    ```bash
-   uv run --with notebook jupyter notebook
+   uv run jupyter notebook
    ```
 
-3. The first time takes a while, because uv downloads Jupyter Notebook. After that, your web browser opens with Jupyter Notebook. If it doesn't, the terminal prints a link that starts with `http://localhost`. Copy it into your browser.
+3. Your web browser opens with Jupyter Notebook. If it doesn't, the terminal prints a link that starts with `http://localhost`. Copy it into your browser.
 4. The page that opens lists the files in your `python-101` folder. That's all you need to check.
 5. To stop Jupyter Notebook, click in the terminal and press **Ctrl + C**. It may ask whether to shut down; type `y` and press Enter. Closing the browser tab on its own doesn't stop it.
 
@@ -123,7 +125,7 @@ Open VS Code yourself and use **File → Open Folder**.
 Copy the link that starts with `http://localhost` from the terminal into your browser.
 
 **The notebook page stopped working.**
-The terminal running Jupyter Notebook was closed. Open a new terminal in the `python-101` folder and run `uv run --with notebook jupyter notebook` again.
+The terminal running Jupyter Notebook was closed. Open a new terminal in the `python-101` folder and run `uv run jupyter notebook` again.
 
 **Red text in the terminal.**
 Read the last line, then copy it into a search engine, or send a screenshot to the address in the video description.
