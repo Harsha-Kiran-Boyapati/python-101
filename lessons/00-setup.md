@@ -1,6 +1,6 @@
 # Lesson 0: Set up your laptop
 
-Install four tools, then run your first line of Python. You only do this once.
+Install the tools you need for this course. You only do this once. No code yet; that starts in the next lesson.
 
 If something goes wrong, see [Stuck?](#stuck).
 
@@ -78,9 +78,7 @@ Now make two folders inside it. In VS Code's file list on the left, click the **
 - `syntax` is for notebooks where you *try things*.
 - `apps` is for programs you'll *run again*.
 
-## Step 5: Your first notebook
-
-A **notebook** is a page where you type a little code, run it, and see the answer right below. Yours runs in your web browser.
+## Step 5: Check that JupyterLab opens
 
 1. In VS Code's menu, choose **Terminal → New Terminal**. A terminal opens at the bottom, already inside your `python-101` folder.
 2. Type:
@@ -90,30 +88,12 @@ A **notebook** is a page where you type a little code, run it, and see the answe
    ```
 
 3. The first time takes a while, because uv downloads JupyterLab. After that, your web browser opens with JupyterLab. If it doesn't, the terminal prints a link that starts with `http://localhost`. Copy it into your browser.
-
-   **Keep that terminal open.** It is what's running JupyterLab. If you close it, the notebook stops.
-
-4. On the left side of JupyterLab, double-click the `syntax` folder. Then, in the main area under **Notebook**, click the tile that says **Python 3**. A new notebook opens.
-5. Click in the first cell and type:
-
-   ```python
-   2 + 2
-   ```
-
-6. Press **Shift + Enter**. Below the cell you should see `4`. That's your first Python.
-7. In the next cell, type this and press **Shift + Enter** again:
-
-   ```python
-   print("Hello, Anantapur")
-   ```
-
-8. Give it a name. Right-click the notebook's tab at the top, choose **Rename Notebook**, and call it `basics`. Then save with **Ctrl + S** (**Cmd + S** on a Mac). You'll keep adding to this notebook in the next lessons.
-
-When you're done for the day, click in the terminal and press **Ctrl + C**. It may ask whether to shut down; type `y` and press Enter. Closing the browser tab on its own doesn't stop it.
+4. On the left side of JupyterLab you should see your `syntax` and `apps` folders. That's all you need to check.
+5. To stop JupyterLab, click in the terminal and press **Ctrl + C**. It may ask whether to shut down; type `y` and press Enter. Closing the browser tab on its own doesn't stop it.
 
 ## Step 6: One check for later
 
-You'll use a tool called `curl` in week 3. Check that you have it. In the terminal:
+You'll use a tool called `curl` later in the course. Check that you have it. In the terminal:
 
 **Windows (PowerShell):**
 
@@ -129,16 +109,9 @@ curl --version
 
 Any version number is fine. On Windows, always type `curl.exe` with the `.exe`, because plain `curl` in PowerShell can behave differently.
 
-## Your turn
-
-1. Change the message to say hello to *you*, using your own name. Run the cell.
-2. Change the numbers in `2 + 2` and run that cell again.
-
-Two changes, and you're done.
-
 ## Left out on purpose
 
-We didn't explain what a *virtual environment* is, what the `pyproject.toml` file does, or how uv works inside. You don't need any of it today. We'll come back to it when it's useful.
+We didn't explain what a *virtual environment* is, what the `pyproject.toml` file does, or how uv works inside. You don't need any of it yet. We'll come back to it when it's useful.
 
 ## Stuck?
 
@@ -158,8 +131,8 @@ Copy the link that starts with `http://localhost` from the terminal into your br
 The terminal running JupyterLab was closed. Open a new terminal in the `python-101` folder and run `uv run --with jupyterlab jupyter lab` again.
 
 **Red text in the terminal.**
-Errors are normal, and everyone gets them. Read the last line, then copy it into a search engine, or send a screenshot to the address in the video description.
+Read the last line, then copy it into a search engine, or send a screenshot to the address in the video description.
 
 ---
 
-Next: [Lesson 1](01-hello.md), where you'll write a program that greets you by name.
+Next: [Lesson 1: Hello world](01-hello-world.md)
