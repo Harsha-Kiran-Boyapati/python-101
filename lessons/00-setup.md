@@ -62,7 +62,6 @@ In the terminal, type these lines one at a time, pressing Enter after each:
 ```bash
 uv init --bare python-101
 cd python-101
-uv add --dev jupyterlab
 code .
 ```
 
@@ -70,7 +69,6 @@ What each line does:
 
 - `uv init --bare python-101` makes a new folder called `python-101` for your work.
 - `cd python-101` moves you into that folder.
-- `uv add --dev jupyterlab` adds JupyterLab, the notebook that runs in your browser.
 - `code .` opens the folder in VS Code.
 
 If `code .` says it isn't found, open VS Code yourself, choose **File → Open Folder**, and pick the `python-101` folder.
@@ -88,10 +86,10 @@ A **notebook** is a page where you type a little code, run it, and see the answe
 2. Type:
 
    ```bash
-   uv run jupyter lab
+   uv run --with jupyterlab jupyter lab
    ```
 
-3. After a moment, your web browser opens with JupyterLab. If it doesn't, the terminal prints a link that starts with `http://localhost`. Copy it into your browser.
+3. The first time takes a while, because uv downloads JupyterLab. After that, your web browser opens with JupyterLab. If it doesn't, the terminal prints a link that starts with `http://localhost`. Copy it into your browser.
 
    **Keep that terminal open.** It is what's running JupyterLab. If you close it, the notebook stops.
 
@@ -157,7 +155,7 @@ Open VS Code yourself and use **File → Open Folder**.
 Copy the link that starts with `http://localhost` from the terminal into your browser.
 
 **The notebook page stopped working.**
-The terminal running JupyterLab was closed. Open a new terminal in the `python-101` folder and run `uv run jupyter lab` again.
+The terminal running JupyterLab was closed. Open a new terminal in the `python-101` folder and run `uv run --with jupyterlab jupyter lab` again.
 
 **Red text in the terminal.**
 Errors are normal, and everyone gets them. Read the last line, then copy it into a search engine, or send a screenshot to the address in the video description.
