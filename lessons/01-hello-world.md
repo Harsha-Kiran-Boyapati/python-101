@@ -23,19 +23,11 @@ A **notebook** is a page made of **cells**. You type code into a cell, press **C
 ## Make your first notebook
 
 1. In the browser, click **New**, then **Notebook**. If it asks which kernel to use, choose **Python 3 (ipykernel)**. (A *kernel* is the engine that runs your code.)
-2. Click the name **Untitled** at the top, change it to `basics`, and confirm. The notebook is now saved as `basics.ipynb` in your `python-101` folder.
+2. Click the name **Untitled** at the top, change it to `hello`, and confirm. The notebook is now saved as `hello.ipynb` in your `python-101` folder.
 
 ## Try it
 
 Click in the first cell and type:
-
-```python
-2 + 2
-```
-
-Press **Ctrl + Enter** (**Cmd + Enter** on a Mac). Below the cell you see `4`.
-
-Click the **+** button in the toolbar to add a new cell below, click in it, and type:
 
 ```python
 print("Hello, world")
@@ -79,7 +71,7 @@ Something is missing or extra. Check that every opening quote and bracket has a 
 Python cares about capital letters. It must be `print`, all lowercase.
 
 **The page stopped working.**
-The terminal running Jupyter Notebook was closed. Open a new terminal, run the two commands above again, and click your `basics.ipynb` in the file list.
+The terminal running Jupyter Notebook was closed. Open a new terminal, run the two commands above again, and click your `hello.ipynb` in the file list.
 
 **To stop Jupyter Notebook:** click in the terminal and press **Ctrl + C**. It may ask whether to shut down; type `y` and press Enter.
 
