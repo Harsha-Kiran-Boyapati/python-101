@@ -73,11 +73,6 @@ What each line does:
 
 If `code .` says it isn't found, open VS Code yourself, choose **File → Open Folder**, and pick the `python-101` folder.
 
-Now make two folders inside it. In VS Code's file list on the left, click the **New Folder** button and name the first one `syntax`. Make another one called `apps`.
-
-- `syntax` is for notebooks where you *try things*.
-- `apps` is for programs you'll *run again*.
-
 ## Step 5: Check that Jupyter Notebook opens
 
 1. In VS Code's menu, choose **Terminal → New Terminal**. A terminal opens at the bottom, already inside your `python-101` folder.
@@ -88,7 +83,7 @@ Now make two folders inside it. In VS Code's file list on the left, click the **
    ```
 
 3. The first time takes a while, because uv downloads Jupyter Notebook. After that, your web browser opens with Jupyter Notebook. If it doesn't, the terminal prints a link that starts with `http://localhost`. Copy it into your browser.
-4. The page that opens lists your files. You should see your `syntax` and `apps` folders. That's all you need to check.
+4. The page that opens lists the files in your `python-101` folder. That's all you need to check.
 5. To stop Jupyter Notebook, click in the terminal and press **Ctrl + C**. It may ask whether to shut down; type `y` and press Enter. Closing the browser tab on its own doesn't stop it.
 
 ## Step 6: One check for later
