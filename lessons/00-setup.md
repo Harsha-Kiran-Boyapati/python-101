@@ -1,20 +1,19 @@
-# Day 0: Set up your laptop
+# Lesson 0: Set up your laptop
 
-**By the end of this page** you will have typed your first line of Python on your own laptop and watched it answer.
+Install four tools, then run your first line of Python. You only do this once.
 
-That's all. You don't need any experience. If something goes wrong, that's normal, and the [Stuck?](#stuck) section at the bottom covers the common problems.
-
-**Time:** about 30 minutes, once. Every program you write in the next 30 days runs on this setup.
+If something goes wrong, see [Stuck?](#stuck).
 
 ## The idea
 
-You need three tools:
+You need four tools:
 
 | Tool | What it is |
 |---|---|
 | **Python** | The language you'll learn |
-| **VS Code** | The place you write it |
+| **VS Code** | Where you keep your files and write your programs |
 | **uv** | A small helper that installs Python for you and keeps each project tidy |
+| **JupyterLab** | A notebook that opens in your web browser, where you try a little code and see the answer straight away |
 
 You'll type instructions into a **terminal**. A terminal is just a plain window where you type a command and the computer answers. You can't break anything by typing the commands on this page.
 
@@ -63,7 +62,7 @@ In the terminal, type these lines one at a time, pressing Enter after each:
 ```bash
 uv init --bare python-101
 cd python-101
-uv add --dev ipykernel
+uv add --dev jupyterlab
 code .
 ```
 
@@ -71,7 +70,7 @@ What each line does:
 
 - `uv init --bare python-101` makes a new folder called `python-101` for your work.
 - `cd python-101` moves you into that folder.
-- `uv add --dev ipykernel` adds the piece that lets VS Code run notebooks.
+- `uv add --dev jupyterlab` adds JupyterLab, the notebook that runs in your browser.
 - `code .` opens the folder in VS Code.
 
 If `code .` says it isn't found, open VS Code yourself, choose **File → Open Folder**, and pick the `python-101` folder.
@@ -83,12 +82,20 @@ Now make two folders inside it. In VS Code's file list on the left, click the **
 
 ## Step 5: Your first notebook
 
-A **notebook** is a page where you type a little code, run it, and see the answer right below.
+A **notebook** is a page where you type a little code, run it, and see the answer right below. Yours runs in your web browser.
 
-1. If VS Code offers to install the **Python** or **Jupyter** extensions, say yes.
-2. Press **Ctrl + Shift + P** (**Cmd + Shift + P** on a Mac). A box opens at the top.
-3. Type `Create: New Jupyter Notebook` and press Enter.
-4. In the top right, click **Select Kernel**, choose **Python Environments**, and pick the entry that says `.venv`. (A *kernel* is the engine that runs your code. Picking `.venv` means it uses the Python that uv set up for you.)
+1. In VS Code's menu, choose **Terminal → New Terminal**. A terminal opens at the bottom, already inside your `python-101` folder.
+2. Type:
+
+   ```bash
+   uv run jupyter lab
+   ```
+
+3. After a moment, your web browser opens with JupyterLab. If it doesn't, the terminal prints a link that starts with `http://localhost`. Copy it into your browser.
+
+   **Keep that terminal open.** It is what's running JupyterLab. If you close it, the notebook stops.
+
+4. On the left side of JupyterLab, double-click the `syntax` folder. Then, in the main area under **Notebook**, click the tile that says **Python 3**. A new notebook opens.
 5. Click in the first cell and type:
 
    ```python
@@ -102,7 +109,9 @@ A **notebook** is a page where you type a little code, run it, and see the answe
    print("Hello, Anantapur")
    ```
 
-8. Save with **Ctrl + S** (**Cmd + S** on a Mac). Name it `basics`, and save it in the `syntax` folder. You'll keep adding to this notebook over the next two days.
+8. Give it a name. Right-click the notebook's tab at the top, choose **Rename Notebook**, and call it `basics`. Then save with **Ctrl + S** (**Cmd + S** on a Mac). You'll keep adding to this notebook in the next lessons.
+
+When you're done for the day, click in the terminal and press **Ctrl + C**. It may ask whether to shut down; type `y` and press Enter. Closing the browser tab on its own doesn't stop it.
 
 ## Step 6: One check for later
 
@@ -144,12 +153,15 @@ Check that you opened *PowerShell*, not the older Command Prompt, and that you p
 **`code .` is not found.**
 Open VS Code yourself and use **File → Open Folder**.
 
-**There's no `.venv` in the kernel list.**
-Close VS Code, open it again on the `python-101` folder, and click **Select Kernel** once more.
+**The browser didn't open.**
+Copy the link that starts with `http://localhost` from the terminal into your browser.
+
+**The notebook page stopped working.**
+The terminal running JupyterLab was closed. Open a new terminal in the `python-101` folder and run `uv run jupyter lab` again.
 
 **Red text in the terminal.**
 Errors are normal, and everyone gets them. Read the last line, then copy it into a search engine, or send a screenshot to the address in the video description.
 
 ---
 
-Next: [Day 1](day-01-hello.md), where you'll write a program that greets you by name.
+Next: [Lesson 1](01-hello.md), where you'll write a program that greets you by name.

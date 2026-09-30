@@ -6,6 +6,6 @@ This repo is the **reference**: it shows what your `python-101` folder should lo
 
 ## Lessons
 
-- [Day 0: Set up your laptop](lessons/day-00-setup.md)
+- [Lesson 0: Set up your laptop](lessons/00-setup.md)
 
 More lessons are coming.
