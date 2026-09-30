@@ -13,7 +13,7 @@ You need four tools:
 | **Python** | The language you'll learn |
 | **VS Code** | Where you keep your files and write your programs |
 | **uv** | A small helper that installs Python for you and keeps each project tidy |
-| **JupyterLab** | A notebook that opens in your web browser, where you try a little code and see the answer straight away |
+| **Jupyter Notebook** | A notebook that opens in your web browser, where you try a little code and see the answer straight away |
 
 You'll type instructions into a **terminal**. A terminal is just a plain window where you type a command and the computer answers. You can't break anything by typing the commands on this page.
 
@@ -78,18 +78,18 @@ Now make two folders inside it. In VS Code's file list on the left, click the **
 - `syntax` is for notebooks where you *try things*.
 - `apps` is for programs you'll *run again*.
 
-## Step 5: Check that JupyterLab opens
+## Step 5: Check that Jupyter Notebook opens
 
 1. In VS Code's menu, choose **Terminal → New Terminal**. A terminal opens at the bottom, already inside your `python-101` folder.
 2. Type:
 
    ```bash
-   uv run --with jupyterlab jupyter lab
+   uv run --with notebook jupyter notebook
    ```
 
-3. The first time takes a while, because uv downloads JupyterLab. After that, your web browser opens with JupyterLab. If it doesn't, the terminal prints a link that starts with `http://localhost`. Copy it into your browser.
-4. On the left side of JupyterLab you should see your `syntax` and `apps` folders. That's all you need to check.
-5. To stop JupyterLab, click in the terminal and press **Ctrl + C**. It may ask whether to shut down; type `y` and press Enter. Closing the browser tab on its own doesn't stop it.
+3. The first time takes a while, because uv downloads Jupyter Notebook. After that, your web browser opens with Jupyter Notebook. If it doesn't, the terminal prints a link that starts with `http://localhost`. Copy it into your browser.
+4. The page that opens lists your files. You should see your `syntax` and `apps` folders. That's all you need to check.
+5. To stop Jupyter Notebook, click in the terminal and press **Ctrl + C**. It may ask whether to shut down; type `y` and press Enter. Closing the browser tab on its own doesn't stop it.
 
 ## Step 6: One check for later
 
@@ -128,7 +128,7 @@ Open VS Code yourself and use **File → Open Folder**.
 Copy the link that starts with `http://localhost` from the terminal into your browser.
 
 **The notebook page stopped working.**
-The terminal running JupyterLab was closed. Open a new terminal in the `python-101` folder and run `uv run --with jupyterlab jupyter lab` again.
+The terminal running Jupyter Notebook was closed. Open a new terminal in the `python-101` folder and run `uv run --with notebook jupyter notebook` again.
 
 **Red text in the terminal.**
 Read the last line, then copy it into a search engine, or send a screenshot to the address in the video description.
