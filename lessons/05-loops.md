@@ -128,4 +128,4 @@ The condition in your `while` loop never becomes false, usually because nothing 
 
 ---
 
-Next: Lesson 6
+Next: [Lesson 6: Branching](06-branching.md)
