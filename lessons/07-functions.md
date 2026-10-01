@@ -126,4 +126,4 @@ A variable made inside a function exists only inside it. Return the value to use
 
 ---
 
-Next: Lesson 8
+Next: [Lesson 8: Number guesser](08-number-guesser.md)
