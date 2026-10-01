@@ -1,7 +1,5 @@
 # Lesson 3: Numbers
 
-Write a program that turns a number of seconds into minutes and seconds.
-
 ## The idea
 
 Python does arithmetic with `+`, `-` and `*` (times). This lesson uses whole numbers like `7`.

@@ -1,7 +1,5 @@
 # Lesson 4: Strings
 
-Write a program that asks for your name and town and prints a neat greeting.
-
 ## The idea
 
 A **string** is text: a value written inside quotes. Single or double quotes both work, as long as the closing quote matches the opening one: `'Asha'` or `"Asha"`.

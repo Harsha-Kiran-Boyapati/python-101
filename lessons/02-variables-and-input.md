@@ -1,7 +1,5 @@
 # Lesson 2: Variables and input
 
-Write a program that asks for your name and greets you.
-
 ## The idea
 
 A **variable** is a name that holds a value. This stores the text `Asha` under the name `name`:

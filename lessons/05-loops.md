@@ -1,7 +1,5 @@
 # Lesson 5: Loops
 
-Write a program that prints the multiplication table of a number you choose, and one that keeps asking until you give the right password.
-
 ## The idea
 
 A **loop** repeats code. Python has two kinds.

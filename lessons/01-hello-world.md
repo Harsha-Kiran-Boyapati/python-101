@@ -1,7 +1,5 @@
 # Lesson 1: Hello world
 
-Run your first code in a notebook and make the computer print a message you wrote.
-
 ## The idea
 
 A **notebook** is a page made of **cells**. You type code into a cell, press **Ctrl + Enter** (**Cmd + Enter** on a Mac) to run it, and the answer appears right below.
