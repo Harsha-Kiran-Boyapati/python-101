@@ -1,18 +1,24 @@
 # Lesson 5: Loops
 
-Write a program that prints the multiplication table of a number you choose.
+Write a program that prints the multiplication table of a number you choose, and one that keeps asking until you give the right password.
 
 ## The idea
 
-A **loop** repeats code. A `for` loop repeats it once for each value in a sequence.
+A **loop** repeats code. Python has two kinds.
 
-`range` makes a sequence of numbers:
+A `for` loop repeats code once for each value in a sequence. `range` makes a sequence of numbers:
 
 - `range(5)` gives `0, 1, 2, 3, 4`. It starts at 0 and stops *before* 5.
 - `range(1, 6)` gives `1, 2, 3, 4, 5`. The first number is where it starts, and the second is where it stops, not included.
 - `range(5, 0, -1)` gives `5, 4, 3, 2, 1`. The third number is the step.
 
-The lines that repeat go under the `for` line, **indented** by four spaces. The `for` line ends with a colon.
+A `while` loop repeats code for as long as a **condition** is true. A condition compares two things and is either `True` or `False`:
+
+- `count < 3` is true while `count` is less than 3.
+- `count > 3` is true while `count` is greater than 3.
+- `password != "python"` is true while `password` is not `"python"`.
+
+With both kinds, the lines that repeat go under the first line, **indented** by four spaces, and the first line ends with a colon.
 
 ## Start a notebook
 
@@ -65,6 +71,28 @@ print(total)
 
 You see `15`. The `print` is not indented, so it runs once, after the loop ends.
 
+Now a `while` loop:
+
+```python
+count = 0
+while count < 3:
+    print("count is", count)
+    count = count + 1
+```
+
+You see `count is 0`, `count is 1` and `count is 2`. Python checks the condition before each pass. Something inside the loop has to change `count`, or the condition never becomes false and the loop never ends.
+
+A `while` loop is good for "keep asking until":
+
+```python
+password = ""
+while password != "python":
+    password = input("Password? ")
+print("Welcome")
+```
+
+Type a wrong password a few times, then `python`. It asks again after every wrong answer, and prints `Welcome` once you get it right.
+
 ## Build it
 
 In a new cell:
@@ -79,24 +107,28 @@ Answer `7`. You see the 7 times table, from `7 x 1 = 7` to `7 x 10 = 70`.
 
 ## Exercise
 
-1. Print the numbers from 10 down to 1.
+1. Print the numbers from 10 down to 1 with a `for` loop.
 2. Ask for a number and print the total of the numbers from 1 up to it.
-3. Remove the indent from the `print` line in a `for` loop and run it. Read the error.
+3. Print the numbers from 5 down to 1 with a `while` loop.
+4. Remove the indent from the `print` line in a `for` loop and run it. Read the error.
 
 ## Left out on purpose
 
-We didn't cover loops inside loops, stopping a loop early, or `while` loops. `while` comes in the next lesson.
+We didn't cover loops inside loops or stopping a loop early. Comparisons and decisions get their own lesson next.
 
 ## Stuck?
 
 **`IndentationError: expected an indented block`**
-The lines under the `for` line need to be indented by four spaces.
+The lines under the first line of the loop need to be indented by four spaces.
 
 **`SyntaxError`**
-Check that the `for` line ends with a colon.
+Check that the `for` or `while` line ends with a colon.
 
-**My loop stops one short.**
+**My `for` loop stops one short.**
 `range` does not include its stop number. To get `1` to `10`, use `range(1, 11)`.
+
+**The cell never finishes and keeps printing.**
+The condition in your `while` loop never becomes false, usually because nothing inside the loop changes the variable. Choose **Kernel → Interrupt** to stop it, then fix the loop.
 
 ---
 
