@@ -10,5 +10,6 @@ This repo is the **reference**: it shows what your `python-101` folder should lo
 - [Lesson 1: Hello world](lessons/01-hello-world.md)
 - [Lesson 2: Variables and input](lessons/02-variables-and-input.md)
 - [Lesson 3: Numbers](lessons/03-numbers.md)
+- [Lesson 4: Strings](lessons/04-strings.md)
 
 More lessons are coming.

@@ -111,4 +111,4 @@ What was typed can't become a whole number. Letters, an empty answer, and number
 
 ---
 
-Next: Lesson 4
+Next: [Lesson 4: Strings](04-strings.md)
