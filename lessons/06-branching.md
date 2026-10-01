@@ -79,30 +79,11 @@ else:
 
 You see `Welcome`.
 
-## Build it
-
-In a new cell:
-
-```python
-marks = int(input("Marks out of 100: "))
-if marks >= 75:
-    grade = "A"
-elif marks >= 60:
-    grade = "B"
-elif marks >= 40:
-    grade = "C"
-else:
-    grade = "Fail"
-print(f"Grade: {grade}")
-```
-
-Answer `65`. You see `Grade: B`. Try `90`, `45` and `20`.
-
 ## Exercise
 
 1. Ask for a number and print whether it is even or odd. Use `%` from Lesson 3.
 2. Ask for an age. Print `child` under 13, `teenager` under 20, and `adult` otherwise.
-3. In the grade program, put the `marks >= 40` check first and run it with `90`. Read the result and work out why it happened.
+3. In the `elif` example, put the `marks >= 40` check first and set `marks = 90`. Run it, read the result, and work out why it happened.
 4. Use `=` instead of `==` in an `if` condition and run it. Read the error.
 
 ## Left out on purpose
