@@ -113,4 +113,4 @@ Check that every opening quote has a matching closing quote.
 
 ---
 
-Next: Lesson 5
+Next: [Lesson 5: Loops](05-loops.md)
