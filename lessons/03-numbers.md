@@ -11,7 +11,7 @@ Two more operators matter:
 - `//` divides and keeps only the whole part. `7 // 2` is `3`.
 - `%` gives what is left over. `7 % 2` is `1`.
 
-A number and text that looks like a number are different things. `5` is a number. `"5"` is text. The `type` function tells you which: `int` for a whole number, `str` for text.
+A number and text that looks like a number are different things. `5` is a number. `"5"` is text. A **type** is the set of all possible values of one kind: `int` is every whole number, and `str` is every piece of text. The `type` function tells you which type a value belongs to.
 
 Lesson 2 showed that `input` always gives back text. To use what someone typed as a number, wrap it in `int(...)`, which turns text into a whole number.
 
