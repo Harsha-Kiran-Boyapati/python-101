@@ -16,7 +16,9 @@ A `while` loop repeats code for as long as a **condition** is true. A condition 
 - `count > 3` is true while `count` is greater than 3.
 - `password != "python"` is true while `password` is not `"python"`.
 
-With both kinds, the lines that repeat go under the first line, **indented** by four spaces, and the first line ends with a colon.
+Python uses **indentation**, the spaces at the start of a line, to know which lines belong inside the loop. The lines that repeat go under the first line, indented by four spaces, and the first line ends with a colon. A line that is not indented is outside the loop and runs once, after it. Without the indentation, Python gives an error.
+
+In a notebook, pressing Enter after the colon indents the next line for you. Press **Tab** to indent a line yourself.
 
 ## Try it
 

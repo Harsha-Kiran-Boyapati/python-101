@@ -23,7 +23,7 @@ Branching means running different code depending on a condition:
 - `elif` (short for "else if") checks another condition, but only if the ones before it were false.
 - `else` runs when none of the conditions was true.
 
-Only the first branch whose condition is true runs. As with loops, each `if`, `elif` and `else` line ends with a colon, and the lines under it are indented by four spaces.
+Only the first branch whose condition is true runs. Indentation works as it did in loops: each `if`, `elif` and `else` line ends with a colon, and the lines indented under it are the ones that belong to that branch.
 
 ## Try it
 
