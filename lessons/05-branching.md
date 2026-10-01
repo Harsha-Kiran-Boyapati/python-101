@@ -1,4 +1,4 @@
-# Lesson 6: Branching
+# Lesson 5: Branching
 
 ## The idea
 
@@ -23,7 +23,9 @@ Branching means running different code depending on a condition:
 - `elif` (short for "else if") checks another condition, but only if the ones before it were false.
 - `else` runs when none of the conditions was true.
 
-Only the first branch whose condition is true runs. Indentation works as it did in loops: each `if`, `elif` and `else` line ends with a colon, and the lines indented under it are the ones that belong to that branch.
+Only the first branch whose condition is true runs. Python uses **indentation**, the spaces at the start of a line, to know which lines belong to a branch. Each `if`, `elif` and `else` line ends with a colon, and the lines indented under it, by four spaces, are the ones that belong to it. A line that is not indented runs whatever the condition says. Without the indentation, Python gives an error.
+
+In a notebook, pressing Enter after the colon indents the next line for you. Press **Tab** to indent a line yourself.
 
 ## Try it
 
@@ -106,4 +108,4 @@ You compared text to a number. `input` gives text, so wrap it in `int(...)`.
 
 ---
 
-Next: Lesson 7
+Next: [Lesson 6: Loops](06-loops.md)

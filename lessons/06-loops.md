@@ -1,4 +1,4 @@
-# Lesson 5: Loops
+# Lesson 6: Loops
 
 ## The idea
 
@@ -10,15 +10,9 @@ A `for` loop repeats code once for each value in a sequence. `range` makes a seq
 - `range(1, 6)` gives `1, 2, 3, 4, 5`. The first number is where it starts, and the second is where it stops, not included.
 - `range(5, 0, -1)` gives `5, 4, 3, 2, 1`. The third number is the step.
 
-A `while` loop repeats code for as long as a **condition** is true. A condition compares two things and is either `True` or `False`:
+A `while` loop repeats code for as long as a condition is true. It uses the same kind of condition as `if` in Lesson 5, such as `count < 3` or `password != "python"`.
 
-- `count < 3` is true while `count` is less than 3.
-- `count > 3` is true while `count` is greater than 3.
-- `password != "python"` is true while `password` is not `"python"`.
-
-Python uses **indentation**, the spaces at the start of a line, to know which lines belong inside the loop. The lines that repeat go under the first line, indented by four spaces, and the first line ends with a colon. A line that is not indented is outside the loop and runs once, after it. Without the indentation, Python gives an error.
-
-In a notebook, pressing Enter after the colon indents the next line for you. Press **Tab** to indent a line yourself.
+As with `if`, the first line of a loop ends with a colon, and the lines that repeat go under it, indented by four spaces. A line that is not indented is outside the loop and runs once, after it.
 
 ## Try it
 
@@ -112,7 +106,7 @@ Answer `7`. You see the 7 times table, from `7 x 1 = 7` to `7 x 10 = 70`.
 
 ## Left out on purpose
 
-We didn't cover loops inside loops or stopping a loop early. Comparisons and decisions get their own lesson next.
+We didn't cover loops inside loops or stopping a loop early.
 
 ## Stuck?
 
@@ -130,4 +124,4 @@ The condition in your `while` loop never becomes false, usually because nothing 
 
 ---
 
-Next: [Lesson 6: Branching](06-branching.md)
+Next: Lesson 7

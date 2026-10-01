@@ -109,4 +109,4 @@ Check that every opening quote has a matching closing quote.
 
 ---
 
-Next: [Lesson 5: Loops](05-loops.md)
+Next: [Lesson 5: Branching](05-branching.md)
