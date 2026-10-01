@@ -22,7 +22,7 @@ print("Hello")
 print('Hello')
 ```
 
-Run the cell with **Ctrl + Enter** (**Cmd + Enter** on a Mac). Both lines print `Hello`.
+Run the cell. Both lines print `Hello`.
 
 Joining strings:
 

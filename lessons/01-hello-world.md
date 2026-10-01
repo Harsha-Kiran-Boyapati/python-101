@@ -48,6 +48,14 @@ Put your own name in place of the dots, and run the cell. Each `print` makes one
 
 Save with **Ctrl + S** (**Cmd + S** on a Mac).
 
+## Notebook basics
+
+- **Ctrl + Enter** (**Cmd + Enter** on a Mac) runs the cell and keeps it selected, so you can change it and run it again. **Shift + Enter** runs the cell and moves to the next one.
+- The **+** button in the toolbar adds a new cell below.
+- A `*` beside a cell means it is still running, or waiting for you to type an answer.
+- **Kernel → Interrupt** stops a cell that runs for too long. **Kernel → Restart** clears everything the notebook remembers, so run the cells again from the top afterwards.
+- **Ctrl + S** (**Cmd + S** on a Mac) saves the notebook.
+
 ## Exercise
 
 1. Make your notebook print three lines: your name, the town you live in, and one thing you want to build.

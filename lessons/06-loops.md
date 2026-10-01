@@ -25,7 +25,7 @@ for i in range(5):
     print(i)
 ```
 
-Run the cell with **Ctrl + Enter** (**Cmd + Enter** on a Mac). You see `0` to `4`, one per line. Each time round the loop, `i` holds the next value.
+Run the cell. You see `0` to `4`, one per line. Each time round the loop, `i` holds the next value.
 
 Change the range:
 

@@ -24,7 +24,7 @@ print(marks)
 print(type(marks))
 ```
 
-Run the cell with **Ctrl + Enter** (**Cmd + Enter** on a Mac). You see `[72, 85, 90]` and `<class 'list'>`.
+Run the cell. You see `[72, 85, 90]` and `<class 'list'>`.
 
 Positions:
 

@@ -27,7 +27,7 @@ print(7 // 2)
 print(7 % 2)
 ```
 
-Run the cell with **Ctrl + Enter** (**Cmd + Enter** on a Mac). You see `10`, `4`, `21`, `3` and `1`, one per line.
+Run the cell. You see `10`, `4`, `21`, `3` and `1`, one per line.
 
 Python follows the usual order: times before plus and minus. Brackets change the order. In a new cell:
 

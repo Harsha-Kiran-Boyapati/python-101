@@ -49,7 +49,7 @@ greet("Asha")
 greet("Ravi")
 ```
 
-Run the cell with **Ctrl + Enter** (**Cmd + Enter** on a Mac). You see `Hello, Asha!` and `Hello, Ravi!`. You wrote the function once and called it twice.
+Run the cell. You see `Hello, Asha!` and `Hello, Ravi!`. You wrote the function once and called it twice.
 
 A function can take more than one parameter and return a result:
 

@@ -39,7 +39,7 @@ print(5 == 3)
 print(type(5 > 3))
 ```
 
-Run the cell with **Ctrl + Enter** (**Cmd + Enter** on a Mac). You see `True`, `False` and `<class 'bool'>`.
+Run the cell. You see `True`, `False` and `<class 'bool'>`.
 
 An `if` with an `else`:
 

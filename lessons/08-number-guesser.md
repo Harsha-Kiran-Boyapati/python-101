@@ -19,7 +19,7 @@ import random
 print(random.randint(1, 6))
 ```
 
-Run the cell with **Ctrl + Enter** (**Cmd + Enter** on a Mac). You see a number from 1 to 6. Run it again and you usually see a different one.
+Run the cell. You see a number from 1 to 6. Run it again and you usually see a different one.
 
 Roll five times with a loop:
 

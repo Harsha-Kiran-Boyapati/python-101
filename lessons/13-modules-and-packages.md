@@ -25,7 +25,7 @@ print(math.factorial(5))
 print(math.gcd(12, 18))
 ```
 
-Run the cell with **Ctrl + Enter** (**Cmd + Enter** on a Mac). You see `120` and `6`. `gcd` is the greatest common divisor.
+Run the cell. You see `120` and `6`. `gcd` is the greatest common divisor.
 
 Import just one name:
 

@@ -36,7 +36,7 @@ response = requests.get("https://jsonplaceholder.typicode.com/todos/1")
 print(response.status_code)
 ```
 
-Run the cell with **Ctrl + Enter** (**Cmd + Enter** on a Mac). You see `200`.
+Run the cell. You see `200`.
 
 `.json()` turns the response into a Python dictionary:
 

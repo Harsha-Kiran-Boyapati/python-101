@@ -23,7 +23,7 @@ name = "Asha"
 print(name)
 ```
 
-Run the cell with **Ctrl + Enter** (**Cmd + Enter** on a Mac). Below it you see `Asha`. Change `Asha` to another name and run it again.
+Run the cell. Below it you see `Asha`. Change `Asha` to another name and run it again.
 
 Now replace both lines with:
 

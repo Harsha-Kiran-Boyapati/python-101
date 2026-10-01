@@ -32,7 +32,7 @@ print(type(nums))
 print(len(nums))
 ```
 
-Run the cell with **Ctrl + Enter** (**Cmd + Enter** on a Mac). You see `{1, 2, 3}`, `<class 'set'>` and `3`.
+Run the cell. You see `{1, 2, 3}`, `<class 'set'>` and `3`.
 
 Turn a list into a set to remove its duplicates:
 

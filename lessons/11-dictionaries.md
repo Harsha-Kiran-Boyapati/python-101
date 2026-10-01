@@ -24,7 +24,7 @@ print(student)
 print(type(student))
 ```
 
-Run the cell with **Ctrl + Enter** (**Cmd + Enter** on a Mac). You see the dictionary, then `<class 'dict'>`.
+Run the cell. You see the dictionary, then `<class 'dict'>`.
 
 Look up values by key:
 
