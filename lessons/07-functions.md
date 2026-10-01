@@ -26,6 +26,15 @@ def double(n):
 
 `result = double(5)` stores `10` in `result`. `print` only shows something on the screen. `return` hands a value back.
 
+A function needs at least one line inside it. To write a function you will fill in later, use `pass`, which does nothing:
+
+```python
+def todo():
+    pass
+```
+
+`pass` works anywhere Python expects indented lines, including under `if`, `else` and loops.
+
 ## Try it
 
 Start a notebook called `functions`.
@@ -101,7 +110,7 @@ We didn't cover default values for parameters, returning more than one value, or
 Check that the line ends with a colon.
 
 **`IndentationError: expected an indented block`**
-The lines inside the function need to be indented by four spaces.
+The lines inside the function need to be indented by four spaces, and there must be at least one. Use `pass` for an empty body.
 
 **`TypeError: greet() missing 1 required positional argument: 'name'`**
 You called the function with too few arguments. Give a value for every parameter.
