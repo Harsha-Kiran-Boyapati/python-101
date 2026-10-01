@@ -13,5 +13,6 @@ This repo is the **reference**: it shows what your `python-101` folder should lo
 - [Lesson 4: Strings](lessons/04-strings.md)
 - [Lesson 5: Branching](lessons/05-branching.md)
 - [Lesson 6: Loops](lessons/06-loops.md)
+- [Lesson 7: Functions](lessons/07-functions.md)
 
 More lessons are coming.

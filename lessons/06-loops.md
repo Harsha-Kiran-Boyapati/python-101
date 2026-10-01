@@ -124,4 +124,4 @@ The condition in your `while` loop never becomes false, usually because nothing 
 
 ---
 
-Next: Lesson 7
+Next: [Lesson 7: Functions](07-functions.md)
