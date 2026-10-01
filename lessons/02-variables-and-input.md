@@ -12,11 +12,9 @@ Here `=` does not mean "equals". It means "store this value in that name". After
 
 `input` is a function that asks the person using the program to type something. It gives back what they typed, and you store that in a variable.
 
-## Start a notebook
-
-If Jupyter Notebook isn't running, start it the way you did in Lesson 1. Click **New**, then **Notebook**, and rename it to `variables`.
-
 ## Try it
+
+Start a notebook called `variables`.
 
 In the first cell, type:
 

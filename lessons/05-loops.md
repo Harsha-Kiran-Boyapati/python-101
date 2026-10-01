@@ -18,11 +18,9 @@ A `while` loop repeats code for as long as a **condition** is true. A condition 
 
 With both kinds, the lines that repeat go under the first line, **indented** by four spaces, and the first line ends with a colon.
 
-## Start a notebook
-
-If Jupyter Notebook isn't running, start it the way you did in Lesson 1. Click **New**, then **Notebook**, and rename it to `loops`.
-
 ## Try it
+
+Start a notebook called `loops`.
 
 In the first cell, type:
 

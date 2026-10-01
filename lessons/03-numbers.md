@@ -13,11 +13,9 @@ A number and text that looks like a number are different things. `5` is a number
 
 Lesson 2 showed that `input` always gives back text. To use what someone typed as a number, wrap it in `int(...)`, which turns text into a whole number.
 
-## Start a notebook
-
-If Jupyter Notebook isn't running, start it the way you did in Lesson 1. Click **New**, then **Notebook**, and rename it to `numbers`.
-
 ## Try it
+
+Start a notebook called `numbers`.
 
 In the first cell, type:
 

@@ -11,11 +11,9 @@ Four things you can do with strings:
 - Change the case with `.upper()` and `.lower()`. These are functions that belong to a string, and you call them with a dot after the string.
 - Put variables inside text with an **f-string**: write an `f` before the opening quote, and put each variable inside curly brackets `{}`.
 
-## Start a notebook
-
-If Jupyter Notebook isn't running, start it the way you did in Lesson 1. Click **New**, then **Notebook**, and rename it to `strings`.
-
 ## Try it
+
+Start a notebook called `strings`.
 
 In the first cell, type:
 
