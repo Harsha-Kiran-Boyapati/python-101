@@ -19,5 +19,7 @@ This repo is the **reference**: it shows what your `python-101` folder should lo
 - [Lesson 10: Sets](lessons/10-sets.md)
 - [Lesson 11: Dictionaries](lessons/11-dictionaries.md)
 - [Lesson 12: Dice roller](lessons/12-dice-roller.md)
+- [Lesson 13: Modules and packages](lessons/13-modules-and-packages.md)
+- [Lesson 14: HTTP and requests](lessons/14-http-and-requests.md)
 
 More lessons are coming.
