@@ -75,4 +75,4 @@ A notebook remembers variables only for cells that have been run. After **Kernel
 
 ---
 
-Next: Lesson 3
+Next: [Lesson 3: Numbers](03-numbers.md)
