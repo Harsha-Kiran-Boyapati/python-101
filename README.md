@@ -15,5 +15,9 @@ This repo is the **reference**: it shows what your `python-101` folder should lo
 - [Lesson 6: Loops](lessons/06-loops.md)
 - [Lesson 7: Functions](lessons/07-functions.md)
 - [Lesson 8: Number guesser](lessons/08-number-guesser.md)
+- [Lesson 9: Lists](lessons/09-lists.md)
+- [Lesson 10: Sets](lessons/10-sets.md)
+- [Lesson 11: Dictionaries](lessons/11-dictionaries.md)
+- [Lesson 12: Dice roller](lessons/12-dice-roller.md)
 
 More lessons are coming.

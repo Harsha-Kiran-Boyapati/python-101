@@ -128,4 +128,4 @@ Press **Ctrl + C** in the terminal to stop a running program.
 
 ---
 
-Next: Lesson 9
+Next: [Lesson 9: Lists](09-lists.md)
