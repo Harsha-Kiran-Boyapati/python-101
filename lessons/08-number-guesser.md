@@ -67,15 +67,47 @@ Guess a number from 1 to 100: 63
 Correct!
 ```
 
+Now finish the game with three changes:
+
+- **Count the guesses.** Start `count` at `0` and add `1` every time round the loop. Print it at the end with an f-string.
+- **Wrap the game in a function.** Put everything from `secret = ...` to the final `print` inside `def play():`, indented by four spaces. The whole game is now one thing you can call.
+- **Play again.** Below the function, a `while` loop calls `play()`, then asks whether to go again. It stops when the answer isn't `y`.
+
+The finished `guess.py`:
+
+```python
+import random
+
+def play():
+    secret = random.randint(1, 100)
+    guess = 0
+    count = 0
+    while guess != secret:
+        guess = int(input("Guess a number from 1 to 100: "))
+        count = count + 1
+        if guess < secret:
+            print("Higher")
+        elif guess > secret:
+            print("Lower")
+    print(f"Correct! You took {count} guesses.")
+
+again = "y"
+while again == "y":
+    play()
+    again = input("Play again? (y/n) ")
+```
+
+Save and run it again with `uv run guess.py`. The game now counts your guesses and offers another round.
+
 ## Exercise
 
-1. Count the guesses, and print how many it took when the guess is right, using an f-string.
-2. Change the range to 1 to 10, and change the prompt to match.
-3. Type a word instead of a number when it asks for a guess. Read the error.
+1. Change the range to 1 to 10, and change the prompt to match.
+2. Type a word instead of a number when it asks for a guess. Read the error.
+3. Make the game say `Well done!` when it takes five guesses or fewer.
 
 ## Left out on purpose
 
-We didn't cover handling a guess that isn't a number, limiting the number of guesses, or playing again. Those come when a project needs them.
+We didn't cover handling a guess that isn't a number, or limiting the number of guesses. Those come when a project needs them.
 
 ## Stuck?
 
@@ -87,6 +119,9 @@ You named a file `random.py`. Python then imports your file instead of its own `
 
 **`ValueError: invalid literal for int()`**
 What was typed can't become a whole number. Type digits only.
+
+**The game never starts.**
+Defining `play()` does not run it. The `while` loop at the bottom has to call it, and it must not be indented under the function.
 
 **The program keeps asking and never ends.**
 Press **Ctrl + C** in the terminal to stop a running program.
