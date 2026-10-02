@@ -140,9 +140,9 @@ Run it with `uv run safe_guess.py` and type letters when it asks for a guess. Th
 ## Exercise
 
 1. Use `ask_number` to ask for your age, and print it only if it is not `None`.
-2. Change `ask_number` so it also prints a message and returns `None` for a number outside `1` to `100`.
+2. Change `ask_number` so it also prints a message and returns `None` for a number below `1` or above `100`.
 3. Ask for a number and divide `100` by it, handling both kinds of error.
-4. Write `check_marks(marks)` that raises a `ValueError` if the marks are below `0`, and another if they are above `100`. Call it inside `try` and `except`, and print the message.
+4. Write `check_marks(marks)` that raises a `ValueError` if the marks are below `0` or above `100`. Call it inside `try` and `except`, and print the message.
 
 ## Left out on purpose
 

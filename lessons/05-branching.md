@@ -27,6 +27,14 @@ Only the first branch whose condition is true runs. Python uses **indentation**,
 
 In a notebook, pressing Enter after the colon indents the next line for you. Press **Tab** to indent a line yourself.
 
+You can combine conditions:
+
+- `a and b` is true when both are true.
+- `a or b` is true when at least one is true.
+- `not a` is true when `a` is false.
+
+An `if` can also sit inside another `if`. Indent the inner one a further four spaces.
+
 ## Try it
 
 Start a notebook called `branching`.
@@ -81,16 +89,49 @@ else:
 
 You see `Welcome`.
 
+Combine conditions with `and`, `or` and `not`:
+
+```python
+age = 15
+if age >= 13 and age < 20:
+    print("teenager")
+
+marks = 120
+if marks < 0 or marks > 100:
+    print("marks must be from 0 to 100")
+
+raining = False
+if not raining:
+    print("no umbrella needed")
+```
+
+You see `teenager`, `marks must be from 0 to 100` and `no umbrella needed`.
+
+An `if` inside an `if`:
+
+```python
+age = 15
+has_ticket = True
+if age >= 13:
+    if has_ticket:
+        print("come in")
+    else:
+        print("no ticket")
+```
+
+You see `come in`. The inner `if` only runs when the outer condition is true.
+
 ## Exercise
 
 1. Ask for a number and print whether it is even or odd. Use `%` from Lesson 3.
 2. Ask for an age. Print `child` under 13, `teenager` under 20, and `adult` otherwise.
 3. In the `elif` example, put the `marks >= 40` check first and set `marks = 90`. Run it, read the result, and work out why it happened.
 4. Use `=` instead of `==` in an `if` condition and run it. Read the error.
+5. Ask for marks. Print `invalid` if they are below `0` or above `100`, and the grade otherwise.
 
 ## Left out on purpose
 
-We didn't cover combining conditions with `and` and `or`, or putting an `if` inside another `if`. Those come when a project needs them.
+We didn't cover what happens when `and` and `or` are mixed in one condition without brackets. Use brackets to be clear.
 
 ## Stuck?
 
