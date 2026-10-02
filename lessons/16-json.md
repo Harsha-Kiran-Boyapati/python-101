@@ -2,13 +2,70 @@
 
 ## The idea
 
-A file holds text, so to save a dictionary or a list, you first turn it into text. **JSON** is the usual way. It is a text format that looks like Python dictionaries and lists:
+A file holds text, so to save a dictionary or a list, you first turn it into text. **JSON** is the usual way. It is a text format built from a few pieces. Here are the pieces on their own, as they would appear in a `.json` file.
 
-```
-{"name": "Asha", "town": "Anantapur", "marks": [72, 85, 90]}
+A string, in double quotes:
+
+```json
+"Asha"
 ```
 
-A few details differ from Python. JSON writes `true`, `false` and `null` in lower case, where Python writes `True`, `False` and `None`. JSON text always uses double quotes.
+A number:
+
+```json
+72
+```
+
+`true`, `false` and `null`, in lower case:
+
+```json
+true
+```
+
+```json
+null
+```
+
+An **array**, a list of values in square brackets:
+
+```json
+[72, 85, 90]
+```
+
+An **object**, pairs of a key and a value in curly brackets:
+
+```json
+{"name": "Asha", "age": 15}
+```
+
+Arrays and objects can hold other arrays and objects, so JSON nests:
+
+```json
+{
+  "name": "Asha",
+  "marks": [72, 85, 90],
+  "address": {"town": "Anantapur", "pin": "515001"},
+  "scholarship": null
+}
+```
+
+The rules:
+
+- A key is always a string in double quotes. `{"name": "Asha"}` is valid. `{name: "Asha"}` is not.
+- A value can be a string, a number, `true`, `false`, `null`, an array or an object.
+- Strings use double quotes only. Single quotes are not valid JSON.
+- There is no comma after the last item, and no comments.
+
+Python turns each piece into a value you already know:
+
+| JSON | Python |
+|---|---|
+| object | dictionary |
+| array | list |
+| string | string |
+| number | `int` |
+| `true`, `false` | `True`, `False` |
+| `null` | `None` |
 
 `json` is a module with four functions:
 
@@ -52,6 +109,24 @@ print(json.loads('{"done": true, "owner": null}'))
 ```
 
 You see `{"done": true, "owner": null}`, then `{'done': True, 'owner': None}`.
+
+JSON keys are always strings. If you use a number as a key, `dumps` turns it into a string:
+
+```python
+print(json.dumps({1: "one"}))
+print(json.loads('{"1": "one"}'))
+```
+
+You see `{"1": "one"}`, then `{'1': 'one'}`. Both times the key is the string `"1"`, not the number `1`.
+
+An object inside an object comes back as a dictionary inside a dictionary. Use one key after another to reach into it:
+
+```python
+data = json.loads('{"name": "Asha", "address": {"town": "Anantapur"}}')
+print(data["address"]["town"])
+```
+
+You see `Anantapur`.
 
 `indent` makes the text easier to read:
 
