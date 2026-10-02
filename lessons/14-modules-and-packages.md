@@ -4,7 +4,7 @@
 
 A **module** is a Python file full of functions and values that you can bring into your program with `import`. You have used one already: `random`. Python comes with many modules, such as `math`, `time` and `string`.
 
-A module can hold more than functions. `math.factorial` is a function, and `math.pi` is a value. By habit, a value that never changes is written in capitals, like `PI`. Python doesn't enforce this, but it tells the reader not to change it.
+A module can hold more than functions. `math.factorial` is a function, and `math.pi` is a value. By convention, a value that never changes is written in capitals, like `PI`. Python doesn't enforce this, but programmers follow it, and it tells the reader not to change the value.
 
 You can import a whole module, or just the names you need:
 

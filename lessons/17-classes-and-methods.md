@@ -18,7 +18,7 @@ class Todo:
         self.done = True
 ```
 
-- `class Todo:` names a new type. By habit, class names start with a capital letter.
+- `class Todo:` names a new type. By convention, class names start with a capital letter. Python doesn't require it, but programmers follow it so that code is easy to read.
 - `__init__` runs when you make a new `Todo`. `self` is the object being made. `self.title = title` stores a value on the object, called an **attribute**.
 - `finish` is a method. The first parameter of a method is always `self`.
 
