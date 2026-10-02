@@ -1,4 +1,4 @@
-# Lesson 10: Sets
+# Lesson 11: Sets
 
 ## The idea
 
@@ -94,4 +94,4 @@ That is what a set does.
 
 ---
 
-Next: [Lesson 11: Dictionaries](11-dictionaries.md)
+Next: [Lesson 12: Dictionaries](12-dictionaries.md)

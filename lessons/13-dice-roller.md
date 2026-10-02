@@ -1,4 +1,4 @@
-# Lesson 12: Dice roller
+# Lesson 13: Dice roller
 
 ## The idea
 
@@ -87,4 +87,4 @@ You named a file `random.py`. Rename it.
 
 ---
 
-Next: [Lesson 13: Modules and packages](13-modules-and-packages.md)
+Next: [Lesson 14: Modules and packages](14-modules-and-packages.md)

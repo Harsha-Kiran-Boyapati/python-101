@@ -1,4 +1,4 @@
-# Lesson 13: Modules and packages
+# Lesson 14: Modules and packages
 
 ## The idea
 
@@ -123,4 +123,4 @@ Don't name a file after a Python module, such as `math.py` or `random.py`. Pytho
 
 ---
 
-Next: [Lesson 14: HTTP and requests](14-http-and-requests.md)
+Next: [Lesson 15: HTTP and requests](15-http-and-requests.md)

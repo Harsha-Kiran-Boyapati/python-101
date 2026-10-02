@@ -107,7 +107,7 @@ Save and run it again with `uv run guess.py`. The game now counts your guesses a
 
 ## Left out on purpose
 
-We didn't cover handling a guess that isn't a number, or limiting the number of guesses. Those come when a project needs them.
+We didn't cover handling a guess that isn't a number, which Lesson 9 does, or limiting the number of guesses.
 
 ## Stuck?
 
@@ -128,4 +128,4 @@ Press **Ctrl + C** in the terminal to stop a running program.
 
 ---
 
-Next: [Lesson 9: Lists](09-lists.md)
+Next: [Lesson 9: Errors](09-errors.md)

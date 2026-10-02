@@ -1,4 +1,4 @@
-# Lesson 9: Lists
+# Lesson 10: Lists
 
 ## The idea
 
@@ -117,4 +117,4 @@ The cell that creates the list hasn't been run. Run it first.
 
 ---
 
-Next: [Lesson 10: Sets](10-sets.md)
+Next: [Lesson 11: Sets](11-sets.md)

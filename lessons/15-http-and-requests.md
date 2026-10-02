@@ -1,4 +1,4 @@
-# Lesson 14: HTTP and requests
+# Lesson 15: HTTP and requests
 
 ## The idea
 
@@ -116,7 +116,7 @@ We didn't cover sending data to a server, extra information a request can carry,
 ## Stuck?
 
 **`ModuleNotFoundError: No module named 'requests'`**
-Run `uv add requests` in a terminal inside your project folder. See Lesson 13.
+Run `uv add requests` in a terminal inside your project folder. See Lesson 14.
 
 **`ConnectionError`**
 Your laptop can't reach the server. Check your internet connection and the spelling of the URL.
@@ -129,4 +129,4 @@ The response wasn't JSON. Print `response.status_code` and `response.text` to se
 
 ---
 
-Next: Lesson 15
+Next: Lesson 16

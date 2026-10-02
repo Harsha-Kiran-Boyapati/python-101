@@ -1,4 +1,4 @@
-# Lesson 11: Dictionaries
+# Lesson 12: Dictionaries
 
 ## The idea
 
@@ -113,4 +113,4 @@ Check that each key has a colon after it and that the pairs are separated by com
 
 ---
 
-Next: [Lesson 12: Dice roller](12-dice-roller.md)
+Next: [Lesson 13: Dice roller](13-dice-roller.md)

@@ -1,11 +1,18 @@
 import random
 
+def ask_number(prompt):
+    while True:
+        try:
+            return int(input(prompt))
+        except ValueError:
+            print("That was not a number, try again")
+
 def play():
     secret = random.randint(1, 100)
     guess = 0
     count = 0
     while guess != secret:
-        guess = int(input("Guess a number from 1 to 100: "))
+        guess = ask_number("Guess a number from 1 to 100: ")
         count = count + 1
         if guess < secret:
             print("Higher")
