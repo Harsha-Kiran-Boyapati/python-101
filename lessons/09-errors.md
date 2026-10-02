@@ -17,6 +17,8 @@ You can **catch** an error and decide what to do, instead of letting the program
 
 Always name the kind after `except`. Catching every error would hide mistakes in your own code.
 
+You can also **raise** an error yourself, with `raise`, when a function is given something it can't use. The message you give says what went wrong.
+
 ## Try it
 
 Start a notebook called `errors`.
@@ -55,6 +57,31 @@ except ZeroDivisionError:
 ```
 
 Run it three times: with `10` and `2`, with `abc`, and with `10` and `0`.
+
+A function can raise an error of its own:
+
+```python
+def check_age(age):
+    if age < 0:
+        raise ValueError("age cannot be negative")
+    return age
+
+print(check_age(15))
+check_age(-5)
+```
+
+You see `15`, then an error whose last line is `ValueError: age cannot be negative`. The message is the text you gave `raise`.
+
+You can catch your own errors like any other. `as error` stores the error in a variable so you can use its message:
+
+```python
+try:
+    check_age(-5)
+except ValueError as error:
+    print(error)
+```
+
+You see `age cannot be negative`.
 
 Here is a function that asks for a number. If the answer isn't one, it prints a message and returns `None`, Python's value for "nothing":
 
@@ -115,10 +142,11 @@ Run it with `uv run safe_guess.py` and type letters when it asks for a guess. Th
 1. Use `ask_number` to ask for your age, and print it only if it is not `None`.
 2. Change `ask_number` so it also prints a message and returns `None` for a number outside `1` to `100`.
 3. Ask for a number and divide `100` by it, handling both kinds of error.
+4. Write `check_marks(marks)` that raises a `ValueError` if the marks are below `0`, and another if they are above `100`. Call it inside `try` and `except`, and print the message.
 
 ## Left out on purpose
 
-We didn't cover the `else` and `finally` parts of `try`, raising your own errors, or catching several kinds of error in one line. Those come when a project needs them.
+We didn't cover the `else` and `finally` parts of `try`, or catching several kinds of error in one line. Those come when a project needs them.
 
 ## Stuck?
 
@@ -130,6 +158,9 @@ The lines under `try` and `except` need to be indented by four spaces.
 
 **`TypeError: '<' not supported between instances of 'NoneType' and 'int'`**
 You compared the result of `ask_number` without checking for `None` first.
+
+**My raised error doesn't stop the program.**
+It only stops it if nothing catches it. A `try` and `except` around the call catches it.
 
 **`NameError: name 'ask_number' is not defined`**
 Run the cell that defines `ask_number` first.
