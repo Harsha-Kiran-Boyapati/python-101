@@ -21,7 +21,8 @@ This repo is the **reference**: it shows what your `python-101` folder should lo
 - [Lesson 12: Dictionaries](lessons/12-dictionaries.md)
 - [Lesson 13: Dice roller](lessons/13-dice-roller.md)
 - [Lesson 14: Modules and packages](lessons/14-modules-and-packages.md)
-- [Lesson 15: HTTP and requests](lessons/15-http-and-requests.md)
-- [Lesson 16: A first server](lessons/16-a-first-server.md)
+- [Lesson 15: Files and JSON](lessons/15-files-and-json.md)
+- [Lesson 18: HTTP and requests](lessons/18-http-and-requests.md)
+- [Lesson 19: A first server](lessons/19-a-first-server.md)
 
 More lessons are coming.
