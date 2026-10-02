@@ -1,8 +1,8 @@
-# Lesson 15: Files and JSON
+# Lesson 15: Files
 
 ## The idea
 
-When a program stops, its variables disappear. A **file** keeps data on your disk, so a program can remember things between runs.
+When a program stops, its variables disappear. A **file** keeps text on your disk, so a program can remember things between runs.
 
 `open` opens a file. It takes the file's name and a mode:
 
@@ -18,8 +18,6 @@ with open("notes.txt", "w") as file:
 ```
 
 `file.write` puts text into the file, and `\n` starts a new line. `file.read()` gives back all the text in the file.
-
-A file holds text, so to save a dictionary or a list, you turn it into **JSON**: a text format that looks like Python dictionaries and lists. `json` is a module. `json.dump(data, file)` writes data to a file as JSON, and `json.load(file)` reads it back as a dictionary or list.
 
 A file name on its own, like `"notes.txt"`, means a file in the folder the program runs from.
 
@@ -70,94 +68,56 @@ with open("notes.txt") as file:
 
 You see all three lines. Using `"w"` here instead would have erased the first two.
 
-Save a dictionary as JSON:
-
-```python
-import json
-
-student = {"name": "Asha", "town": "Anantapur", "marks": [72, 85, 90]}
-with open("student.json", "w") as file:
-    json.dump(student, file)
-
-with open("student.json") as file:
-    print(file.read())
-```
-
-You see `{"name": "Asha", "town": "Anantapur", "marks": [72, 85, 90]}`. That is the dictionary written as text.
-
-Load it back:
-
-```python
-with open("student.json") as file:
-    loaded = json.load(file)
-print(loaded["name"])
-print(loaded["marks"])
-print(type(loaded))
-```
-
-You see `Asha`, `[72, 85, 90]` and `<class 'dict'>`. The dictionary came back.
-
-A file that doesn't exist gives an error you can catch, as in Lesson 9:
+Reading a file that doesn't exist is an error you can catch, as in Lesson 9:
 
 ```python
 try:
-    with open("missing.json") as file:
-        data = json.load(file)
+    with open("missing.txt") as file:
+        print(file.read())
 except FileNotFoundError:
-    print("No saved file yet")
+    print("No such file yet")
 ```
 
-You see `No saved file yet`.
+You see `No such file yet`.
 
 ## Build it
 
-Create a new file called `visits.py` and type:
+Create a new file called `notes.py` and type:
 
 ```python
-import json
+note = input("Write a note: ")
+with open("my_notes.txt", "a") as file:
+    file.write(note + "\n")
 
-try:
-    with open("visits.json") as file:
-        visits = json.load(file)
-except FileNotFoundError:
-    visits = 0
-
-visits = visits + 1
-print(f"This program has run {visits} times")
-
-with open("visits.json", "w") as file:
-    json.dump(visits, file)
+print("All notes:")
+with open("my_notes.txt") as file:
+    for line in file:
+        print(line.strip())
 ```
 
 Run it from a terminal in your project folder:
 
 ```bash
-uv run visits.py
+uv run notes.py
 ```
 
-You see `This program has run 1 times`. Run it again, and again. It says `2`, then `3`. The count survives because it is saved in `visits.json`.
+Type a note. You see `All notes:` and your note. Run it again with another note, and you see both. The notes stay in `my_notes.txt` between runs.
 
 ## Exercise
 
 1. Write three lines of your own into a file, then read them back with a loop.
-2. Save a list of three names with `json.dump`, then load it and print each name.
-3. Delete `visits.json` and run `visits.py` again. What does it print, and why?
+2. Change `notes.py` so it numbers each note when it prints them.
+3. Delete `my_notes.txt` and run `notes.py` again. What happens, and why?
 4. Open a file that doesn't exist without `try`, and read the error.
 
 ## Left out on purpose
 
-We didn't cover reading a file line by line into a list, files that aren't text, spreadsheets, or files in other folders. Those come when a project needs them.
+We didn't cover reading a file into a list, files that aren't text, spreadsheets, or files in other folders. Those come when a project needs them.
 
 ## Stuck?
 
 **`FileNotFoundError: No such file or directory`**
 The file isn't in the folder the program runs from. A notebook runs from the folder it is saved in, and `uv run` runs from the terminal's folder. Check the file's name and where it is.
-
-**`JSONDecodeError`**
-The file is empty or isn't valid JSON. This can happen if a program stopped before it finished writing. Delete the file and run the program again.
-
-**`TypeError: Object of type set is not JSON serializable`**
-JSON can't store a set. Turn it into a list first, with `list(my_set)`.
 
 **My file lost its old contents.**
 Mode `"w"` replaces the whole file. Use `"a"` to add to the end.
@@ -167,4 +127,4 @@ Each line already ends with a newline. Use `line.strip()`.
 
 ---
 
-Next: Lesson 16
+Next: [Lesson 16: JSON](16-json.md)

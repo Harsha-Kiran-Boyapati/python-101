@@ -123,4 +123,4 @@ Don't name a file after a Python module, such as `math.py` or `random.py`. Pytho
 
 ---
 
-Next: [Lesson 15: Files and JSON](15-files-and-json.md)
+Next: [Lesson 15: Files](15-files.md)
