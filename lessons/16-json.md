@@ -224,4 +224,4 @@ You gave `json.load` a string. Use `json.loads` for a string, and `json.load` fo
 
 ---
 
-Next: Lesson 17
+Next: [Lesson 17: Classes and methods](17-classes-and-methods.md)
