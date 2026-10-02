@@ -74,7 +74,7 @@ print(f"You typed {number}")
 
 ## Build it
 
-Open `guess.py` from Lesson 8. Add `ask_number` above `play`, and use it in place of `int(input(...))`:
+Create a new file called `safe_guess.py`. It is the game from Lesson 8 with `ask_number` added above `play`, and used in place of `int(input(...))`:
 
 ```python
 import random
@@ -105,7 +105,7 @@ while again == "y":
     again = input("Play again? (y/n) ")
 ```
 
-Run it with `uv run guess.py` and type letters when it asks for a guess. The game asks again instead of crashing, and only real guesses are counted.
+Run it with `uv run safe_guess.py` and type letters when it asks for a guess. The game asks again instead of crashing, and only real guesses are counted.
 
 ## Exercise
 
