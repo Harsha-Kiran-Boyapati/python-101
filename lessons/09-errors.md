@@ -56,35 +56,35 @@ except ZeroDivisionError:
 
 Run it three times: with `10` and `2`, with `abc`, and with `10` and `0`.
 
-Here is a function that keeps asking until it gets a number:
+Here is a function that asks for a number. If the answer isn't one, it prints a message and returns `None`, Python's value for "nothing":
 
 ```python
 def ask_number(prompt):
-    while True:
-        try:
-            return int(input(prompt))
-        except ValueError:
-            print("That was not a number, try again")
+    try:
+        return int(input(prompt))
+    except ValueError:
+        print("That was not a number")
+        return None
 
 number = ask_number("Type a number: ")
-print(f"You typed {number}")
+print(number)
 ```
 
-`while True` repeats forever, because `True` is always true. The `return` is what ends it: it leaves the function with a number. If `int` fails, the `except` prints a message and the loop asks again.
+Run it twice: once with `abc`, and once with `12`. With `abc` you see the message, then `None`. With `12` you see `12`. To test for `None`, use `is None`, or `is not None` for the opposite.
 
 ## Build it
 
-Create a new file called `safe_guess.py`. It is the game from Lesson 8 with `ask_number` added above `play`, and used in place of `int(input(...))`:
+Create a new file called `safe_guess.py`. It is the game from Lesson 8 with `ask_number` added above `play`, and a check for `None` inside the loop:
 
 ```python
 import random
 
 def ask_number(prompt):
-    while True:
-        try:
-            return int(input(prompt))
-        except ValueError:
-            print("That was not a number, try again")
+    try:
+        return int(input(prompt))
+    except ValueError:
+        print("That was not a number")
+        return None
 
 def play():
     secret = random.randint(1, 100)
@@ -92,11 +92,12 @@ def play():
     count = 0
     while guess != secret:
         guess = ask_number("Guess a number from 1 to 100: ")
-        count = count + 1
-        if guess < secret:
-            print("Higher")
-        elif guess > secret:
-            print("Lower")
+        if guess is not None:
+            count = count + 1
+            if guess < secret:
+                print("Higher")
+            elif guess > secret:
+                print("Lower")
     print(f"Correct! You took {count} guesses.")
 
 again = "y"
@@ -105,12 +106,14 @@ while again == "y":
     again = input("Play again? (y/n) ")
 ```
 
-Run it with `uv run safe_guess.py` and type letters when it asks for a guess. The game asks again instead of crashing, and only real guesses are counted.
+When the guess is `None`, the loop's condition `guess != secret` is still true, so the game asks again. The checks inside `if guess is not None:` are skipped, so a bad entry is not counted as a guess.
+
+Run it with `uv run safe_guess.py` and type letters when it asks for a guess. The game says so and asks again, instead of crashing.
 
 ## Exercise
 
-1. Use `ask_number` to ask for your age, and print it.
-2. Change `ask_number` so it only accepts a number from `1` to `100`, and asks again otherwise.
+1. Use `ask_number` to ask for your age, and print it only if it is not `None`.
+2. Change `ask_number` so it also prints a message and returns `None` for a number outside `1` to `100`.
 3. Ask for a number and divide `100` by it, handling both kinds of error.
 
 ## Left out on purpose
@@ -125,8 +128,8 @@ The kind after `except` must match the kind on the last line of the error.
 **`IndentationError: expected an indented block`**
 The lines under `try` and `except` need to be indented by four spaces.
 
-**The cell never finishes.**
-A `while True` loop only ends when something returns from it. Choose **Kernel → Interrupt**, then check that the `return` is inside the loop.
+**`TypeError: '<' not supported between instances of 'NoneType' and 'int'`**
+You compared the result of `ask_number` without checking for `None` first.
 
 **`NameError: name 'ask_number' is not defined`**
 Run the cell that defines `ask_number` first.
