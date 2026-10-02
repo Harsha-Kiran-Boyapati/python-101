@@ -2,7 +2,9 @@
 
 ## The idea
 
-A **module** is a Python file full of functions that you can bring into your program with `import`. You have used one already: `random`. Python comes with many modules, such as `math` and `time`.
+A **module** is a Python file full of functions and values that you can bring into your program with `import`. You have used one already: `random`. Python comes with many modules, such as `math`, `time` and `string`.
+
+A module can hold more than functions. `math.factorial` is a function, and `math.pi` is a value. By habit, a value that never changes is written in capitals, like `PI`. Python doesn't enforce this, but it tells the reader not to change it.
 
 You can import a whole module, or just the names you need:
 
@@ -36,6 +38,16 @@ print(factorial(4))
 
 You see `24`.
 
+A module can hold values too. `string` holds ready-made pieces of text:
+
+```python
+import string
+print(string.ascii_lowercase)
+print(string.digits)
+```
+
+You see `abcdefghijklmnopqrstuvwxyz` and `0123456789`. These are values, not functions, so they have no brackets.
+
 `time` has a function that waits:
 
 ```python
@@ -50,6 +62,8 @@ You see `one`, then a one-second pause, then `two`.
 Now write a module of your own. In VS Code, create a new file in your project folder called `greetings.py`, and type:
 
 ```python
+TITLE = "Welcome"
+
 def greet(name):
     return f"Hello, {name}!"
 ```
@@ -58,10 +72,11 @@ Save it. Back in the notebook:
 
 ```python
 import greetings
+print(greetings.TITLE)
 print(greetings.greet("Asha"))
 ```
 
-You see `Hello, Asha!`. The notebook found `greetings.py` because it is in the same folder. If you change the file after importing it, choose **Kernel → Restart** and import it again.
+You see `Welcome` and `Hello, Asha!`. Your module holds a value and a function. The notebook found `greetings.py` because it is in the same folder. If you change the file after importing it, choose **Kernel → Restart** and import it again.
 
 Now a package. `requests` is not part of Python, so your project has to list it. Open a new terminal in VS Code (**Terminal → New Terminal**) and run:
 
@@ -82,7 +97,7 @@ You see a version number.
 
 1. Use `math.gcd` to find the greatest common divisor of `48` and `36`.
 2. Use `from random import randint` to print a roll of a six-sided die.
-3. Write a module called `shapes.py` with a function `square(n)` that returns `n` times `n`. Import it and use it.
+3. Write a module called `shapes.py` with a value `SIDES = 4` and a function `square(n)` that returns `n` times `n`. Import it and use both.
 4. Run `import banana` and read the error.
 
 ## Left out on purpose
