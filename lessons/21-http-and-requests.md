@@ -1,4 +1,4 @@
-# Lesson 19: HTTP and requests
+# Lesson 21: HTTP and requests
 
 ## The idea
 
@@ -129,4 +129,4 @@ The response wasn't JSON. Print `response.status_code` and `response.text` to se
 
 ---
 
-Next: [Lesson 20: A first server](20-a-first-server.md)
+Next: [Lesson 22: A first server](22-a-first-server.md)

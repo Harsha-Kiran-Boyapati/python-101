@@ -1,4 +1,4 @@
-# Lesson 20: A first server
+# Lesson 22: A first server
 
 ## The idea
 
@@ -85,7 +85,7 @@ Run it from the second terminal:
 uv run ask_server.py
 ```
 
-You see `{'name': 'Asha', 'town': 'Anantapur'}`. This is the same `requests` code as Lesson 19, now talking to your own server.
+You see `{'name': 'Asha', 'town': 'Anantapur'}`. This is the same `requests` code as Lesson 21, now talking to your own server.
 
 To stop the server, click in its terminal and press **Ctrl + C**.
 
@@ -118,4 +118,4 @@ The address doesn't match any endpoint. Check the spelling of the path.
 
 ---
 
-Next: Lesson 18
+Next: Lesson 20

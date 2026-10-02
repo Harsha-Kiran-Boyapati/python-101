@@ -23,8 +23,10 @@ This repo is the **reference**: it shows what your `python-101` folder should lo
 - [Lesson 14: Modules and packages](lessons/14-modules-and-packages.md)
 - [Lesson 15: Files](lessons/15-files.md)
 - [Lesson 16: JSON](lessons/16-json.md)
-- [Lesson 17: Classes and methods](lessons/17-classes-and-methods.md)
-- [Lesson 19: HTTP and requests](lessons/19-http-and-requests.md)
-- [Lesson 20: A first server](lessons/20-a-first-server.md)
+- [Lesson 17: Classes and instances](lessons/17-classes-and-instances.md)
+- [Lesson 18: Methods](lessons/18-methods.md)
+- [Lesson 19: Class variables](lessons/19-class-variables.md)
+- [Lesson 21: HTTP and requests](lessons/21-http-and-requests.md)
+- [Lesson 22: A first server](lessons/22-a-first-server.md)
 
 More lessons are coming.
