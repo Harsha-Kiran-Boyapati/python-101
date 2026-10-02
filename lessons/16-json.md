@@ -86,38 +86,51 @@ You see `[72, 85, 90]`. A new file called `student.json` appears in your project
 
 ## Build it
 
-Create a new file called `visits.py` and type:
+Create a new file called `contacts.py` and type:
 
 ```python
 import json
 
 try:
-    with open("visits.json") as file:
-        visits = json.load(file)
+    with open("contacts.json") as file:
+        contacts = json.load(file)
 except FileNotFoundError:
-    visits = 0
+    contacts = []
 
-visits = visits + 1
-print(f"This program has run {visits} times")
+name = input("Name: ")
+town = input("Town: ")
+contacts.append({"name": name, "town": town})
 
-with open("visits.json", "w") as file:
-    json.dump(visits, file)
+with open("contacts.json", "w") as file:
+    json.dump(contacts, file)
+
+print(f"{len(contacts)} contacts saved:")
+for contact in contacts:
+    print(contact["name"], "from", contact["town"])
 ```
 
 Run it from a terminal in your project folder:
 
 ```bash
-uv run visits.py
+uv run contacts.py
 ```
 
-You see `This program has run 1 times`. Run it again, and again. It says `2`, then `3`. The count survives because it is saved in `visits.json`. The first time, there is no file, so the `except` starts the count at `0`.
+Answer `Asha` and `Anantapur`. You see `1 contacts saved:` and `Asha from Anantapur`. Run it again with `Ravi` and `Kadapa`, and you see both contacts.
+
+Now open `contacts.json` in VS Code. It holds your list of dictionaries as JSON text:
+
+```
+[{"name": "Asha", "town": "Anantapur"}, {"name": "Ravi", "town": "Kadapa"}]
+```
+
+The first time, there is no file, so the `except` starts with an empty list. Each run loads the list, adds a dictionary, and saves the list again.
 
 ## Exercise
 
 1. Save a list of three names with `json.dump`, then load it and print each name.
 2. Use `json.dumps` with `indent=2` on a dictionary of your own.
 3. Run `json.loads('{"x": 1, "y": [2, 3]}')` and print the second value of `y`.
-4. Delete `visits.json` and run `visits.py` again. What does it print, and why?
+4. Delete `contacts.json` and run `contacts.py` again. What does it print, and why?
 
 ## Left out on purpose
 
