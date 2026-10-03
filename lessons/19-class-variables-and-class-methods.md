@@ -151,4 +151,4 @@ The `@classmethod` line above the method is missing.
 
 ---
 
-Next: Lesson 20
+Next: [Lesson 20: Type hints](20-type-hints.md)
