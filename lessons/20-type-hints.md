@@ -15,7 +15,7 @@ def add(a: int, b: int) -> int:
 - `a: int` and `b: int` say the parameters should be whole numbers.
 - `-> int` says the function returns a whole number. A function that returns nothing is written `-> None`.
 
-Python does **not** enforce type hints. It records them, and your program runs the same with or without them. They are for people reading your code, and for tools that check it before you run it. FastAPI, which you meet in Lesson 22, uses them to read and check the values that arrive in a request.
+Python does **not** enforce type hints. It records them, and your program runs the same with or without them. They are for people reading your code, and for tools that check it before you run it. FastAPI, which you meet in Lesson 23, uses them to read and check the values that arrive in a request.
 
 Hints for collections name what is inside them: `list[int]` is a list of whole numbers, `set[str]` is a set of text, and `dict[str, int]` is a dictionary with text keys and whole-number values. A value that may be a type or `None` is written with `|`, as in `int | None`.
 
@@ -176,4 +176,4 @@ You gave a variable a value of a different type from its hint. Change the value 
 
 ---
 
-Next: Lesson 21
+Next: [Lesson 21: HTTP](21-http.md)

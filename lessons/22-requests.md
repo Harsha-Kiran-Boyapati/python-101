@@ -1,33 +1,12 @@
-# Lesson 21: HTTP and requests
+# Lesson 22: Requests
 
 ## The idea
 
-When a program talks to a website, it sends a **request** to a **server**, and the server sends back a **response**. A **URL** says where to send it.
-
-Many servers return data instead of web pages. That data is usually **JSON**: text that looks like a Python dictionary or list. A response also has a **status code**, a number saying how it went. `200` means OK, and `404` means not found.
-
-`curl` sends a request from the terminal. `requests` sends one from Python. This lesson uses a free practice server, `jsonplaceholder.typicode.com`, which returns made-up to-do items.
+`requests` is a package that sends HTTP requests from Python. It gives you back the response, and you can ask it for the status code and the JSON. This lesson uses the practice server from Lesson 21, `jsonplaceholder.typicode.com`, which returns made-up to-do items.
 
 ## Try it
 
-First, in a terminal, send a request with `curl`. On Windows, type `curl.exe`:
-
-```bash
-curl https://jsonplaceholder.typicode.com/todos/1
-```
-
-You see a JSON response:
-
-```
-{
-  "userId": 1,
-  "id": 1,
-  "title": "delectus aut autem",
-  "completed": false
-}
-```
-
-Now the same request from Python. In the `src` folder, start a notebook called `21_web`. In the first cell, type:
+In the `src` folder, start a notebook called `22_web`. In the first cell, type:
 
 ```python
 import requests
@@ -80,7 +59,7 @@ You see `404`.
 
 ## Build it
 
-In VS Code, create a new file in the `src` folder called `21_todos.py` and type:
+In VS Code, create a new file in the `src` folder called `22_todos.py` and type:
 
 ```python
 import requests
@@ -98,7 +77,7 @@ else:
 Save it and run it from a terminal in your `src` folder:
 
 ```bash
-uv run 21_todos.py
+uv run 22_todos.py
 ```
 
 Answer `3`. You see `fugiat veniam minus`. Run it again with `99999` and you see `Not found`.
@@ -129,4 +108,4 @@ The response wasn't JSON. Print `response.status_code` and `response.text` to se
 
 ---
 
-Next: [Lesson 22: A first server](22-a-first-server.md)
+Next: [Lesson 23: A first server](23-a-first-server.md)

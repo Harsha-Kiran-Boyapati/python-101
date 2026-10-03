@@ -1,4 +1,4 @@
-# Lesson 22: A first server
+# Lesson 23: A first server
 
 ## The idea
 
@@ -24,7 +24,7 @@ In a terminal inside your project folder, install FastAPI:
 uv add "fastapi[standard]"
 ```
 
-In the `src` folder, create a new file called `22_server.py` and type:
+In the `src` folder, create a new file called `23_server.py` and type:
 
 ```python
 from fastapi import FastAPI
@@ -39,7 +39,7 @@ def home():
 Run it from a terminal in your `src` folder:
 
 ```bash
-uv run fastapi dev 22_server.py
+uv run fastapi dev 23_server.py
 ```
 
 You see a line saying the server started at `http://127.0.0.1:8000`, and another giving the address of its documentation. **Keep this terminal open.** It is your server, and closing it stops it.
@@ -54,7 +54,7 @@ You see `{"message":"Hello from my server"}`. Your own program just answered a r
 
 Now open `http://127.0.0.1:8000/docs` in your browser. FastAPI builds this page for you. It lists every endpoint, and you can click one, choose **Try it out**, then **Execute** to send a request without typing anything.
 
-Add a second endpoint to `22_server.py`, below the first:
+Add a second endpoint to `23_server.py`, below the first:
 
 ```python
 @app.get("/about")
@@ -70,7 +70,7 @@ curl http://127.0.0.1:8000/about
 
 You see `{"name":"Harsha","town":"Anantapur"}`.
 
-Your server can be called from Python too. With the server still running, create a file in the `src` folder called `22_ask_server.py` and type:
+Your server can be called from Python too. With the server still running, create a file in the `src` folder called `23_ask_server.py` and type:
 
 ```python
 import requests
@@ -82,10 +82,10 @@ print(response.json())
 Run it from the second terminal, in your `src` folder:
 
 ```bash
-uv run 22_ask_server.py
+uv run 23_ask_server.py
 ```
 
-You see `{'name': 'Harsha', 'town': 'Anantapur'}`. This is the same `requests` code as Lesson 21, now talking to your own server.
+You see `{'name': 'Harsha', 'town': 'Anantapur'}`. This is the same `requests` code as Lesson 22, now talking to your own server.
 
 To stop the server, click in its terminal and press **Ctrl + C**.
 
@@ -118,4 +118,4 @@ The address doesn't match any endpoint. Check the spelling of the path.
 
 ---
 
-Next: Lesson 20
+Next: Lesson 24
