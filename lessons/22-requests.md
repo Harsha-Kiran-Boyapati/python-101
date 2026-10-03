@@ -2,7 +2,7 @@
 
 ## The idea
 
-`requests` is a package that sends HTTP requests from Python. It gives you back the response, and you can ask it for the status code and the JSON. This lesson uses the practice server from Lesson 21, `jsonplaceholder.typicode.com`, which returns made-up to-do items.
+`requests` is a package that sends HTTP requests from Python. `requests.get` sends a `GET`, and `requests.post`, `requests.put` and `requests.delete` send the other methods from Lesson 21. It gives you back the response, and you can ask it for the status code and the JSON. This lesson uses the practice server from Lesson 21, `jsonplaceholder.typicode.com`, which returns made-up to-do items.
 
 ## Try it
 
@@ -57,6 +57,35 @@ print(response.status_code)
 
 You see `404`.
 
+Now send data. `requests.post` sends a `POST`. Its `json=` takes a dictionary, turns it into JSON and sends it as the body of the request. It also sets the `content-type` header to `application/json`, so the server knows how to read the body:
+
+```python
+new = {"title": "Buy milk", "completed": False, "userId": 1}
+response = requests.post("https://jsonplaceholder.typicode.com/todos", json=new)
+print(response.status_code)
+print(response.json())
+```
+
+You see `201`, then the dictionary you sent, with an `id` added: `{'title': 'Buy milk', 'completed': False, 'userId': 1, 'id': 201}`. The server answers with the item it created.
+
+`requests.put` replaces an item, and `requests.delete` removes one:
+
+```python
+changed = {"id": 1, "title": "Buy milk", "completed": True, "userId": 1}
+response = requests.put("https://jsonplaceholder.typicode.com/todos/1", json=changed)
+print(response.status_code)
+print(response.json())
+```
+
+You see `200`, then the item you sent.
+
+```python
+response = requests.delete("https://jsonplaceholder.typicode.com/todos/1")
+print(response.status_code)
+```
+
+You see `200`. As in Lesson 21, this practice server only pretends, so nothing is really saved or removed.
+
 ## Build it
 
 In VS Code, create a new file in the `src` folder called `22_todos.py` and type:
@@ -87,10 +116,11 @@ Answer `3`. You see `fugiat veniam minus`. Run it again with `99999` and you see
 1. Request `https://jsonplaceholder.typicode.com/users/1` and print the `name` and `email`.
 2. Count how many of the `200` to-do items have `userId` equal to `1`.
 3. Request a to-do number that doesn't exist, and print its status code.
+4. Send a `POST` with a to-do of your own, and print the `id` the server gives it.
 
 ## Left out on purpose
 
-We didn't cover sending data to a server, extra information a request can carry, or handling a lost internet connection. Those come when a project needs them.
+We didn't cover extra information a request can carry, or handling a lost internet connection. Those come when a project needs them.
 
 ## Stuck?
 
