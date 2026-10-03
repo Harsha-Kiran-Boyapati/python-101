@@ -1,4 +1,4 @@
-# Lesson 23: A first server
+# Lesson 23: FastAPI
 
 ## The idea
 

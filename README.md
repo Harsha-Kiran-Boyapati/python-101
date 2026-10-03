@@ -29,6 +29,6 @@ This repo is the **reference**: it shows what your `python-101` folder should lo
 - [Lesson 20: Type hints](lessons/20-type-hints.md)
 - [Lesson 21: HTTP](lessons/21-http.md)
 - [Lesson 22: Requests](lessons/22-requests.md)
-- [Lesson 23: A first server](lessons/23-a-first-server.md)
+- [Lesson 23: FastAPI](lessons/23-fastapi.md)
 
 More lessons are coming.

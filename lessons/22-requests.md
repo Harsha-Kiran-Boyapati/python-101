@@ -108,4 +108,4 @@ The response wasn't JSON. Print `response.status_code` and `response.text` to se
 
 ---
 
-Next: [Lesson 23: A first server](23-a-first-server.md)
+Next: [Lesson 23: FastAPI](23-fastapi.md)
