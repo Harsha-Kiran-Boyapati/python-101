@@ -13,7 +13,7 @@ Four things you can do with strings:
 
 ## Try it
 
-In the `scripts` folder, start a notebook called `04_strings`.
+In the `src` folder, start a notebook called `04_strings`.
 
 In the first cell, type:
 

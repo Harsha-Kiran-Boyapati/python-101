@@ -24,7 +24,7 @@ Python also has **special methods**, whose names start and end with two undersco
 
 ## Try it
 
-In the `scripts` folder, start a notebook called `18_methods`.
+In the `src` folder, start a notebook called `18_methods`.
 
 A class with a method, and an instance that uses it:
 

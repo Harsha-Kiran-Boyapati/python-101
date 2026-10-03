@@ -10,7 +10,7 @@ A program you want to run again belongs in a `.py` file, not a notebook. You run
 
 ## Try it
 
-In the `scripts` folder, start a notebook called `08_randomness`.
+In the `src` folder, start a notebook called `08_randomness`.
 
 In the first cell, type:
 
@@ -30,7 +30,7 @@ for i in range(5):
 
 ## Build it
 
-Open your `python-101` folder in VS Code, as you did in Lesson 0. In the file list on the left, right-click the `scripts` folder, choose **New File**, and name the file `08_guess.py`. Type:
+Open your `python-101` folder in VS Code, as you did in Lesson 0. In the file list on the left, right-click the `src` folder, choose **New File**, and name the file `08_guess.py`. Type:
 
 ```python
 import random
@@ -50,10 +50,10 @@ print("Correct!")
 
 `guess` starts at `0` so the loop begins, because `0` is never the secret. Each time round, the program asks for a guess and tells the player which way to go. When the guess equals the secret, the condition `guess != secret` becomes false and the loop ends.
 
-Save with **Ctrl + S** (**Cmd + S** on a Mac). Jupyter Notebook is using your first terminal, so leave it alone and open a new one: in VS Code's menu, choose **Terminal → New Terminal**. It opens in your project folder, so move into the `scripts` folder first. Run the program:
+Save with **Ctrl + S** (**Cmd + S** on a Mac). Jupyter Notebook is using your first terminal, so leave it alone and open a new one: in VS Code's menu, choose **Terminal → New Terminal**. It opens in your project folder, so move into the `src` folder first. Run the program:
 
 ```bash
-cd scripts
+cd src
 uv run 08_guess.py
 ```
 
@@ -113,7 +113,7 @@ We didn't cover handling a guess that isn't a number, which Lesson 9 does, or li
 ## Stuck?
 
 **`can't open file ... No such file or directory`**
-The terminal is in the wrong folder, or the file name is different. Run `uv run 08_guess.py` from the `scripts` folder, and check the file is saved there as `08_guess.py`.
+The terminal is in the wrong folder, or the file name is different. Run `uv run 08_guess.py` from the `src` folder, and check the file is saved there as `08_guess.py`.
 
 **`AttributeError: partially initialized module 'random'`**
 You named a file `random.py`. Python then imports your file instead of its own `random` module. Never name a file after a Python module.

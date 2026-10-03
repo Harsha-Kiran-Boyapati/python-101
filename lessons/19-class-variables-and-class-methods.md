@@ -39,7 +39,7 @@ Class methods are useful for working with class variables, and for creating inst
 
 ## Try it
 
-In the `scripts` folder, start a notebook called `19_class_level`.
+In the `src` folder, start a notebook called `19_class_level`.
 
 Class variables first:
 

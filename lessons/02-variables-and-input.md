@@ -14,7 +14,7 @@ Here `=` does not mean "equals". It means "store this value in that name". After
 
 ## Try it
 
-In the `scripts` folder, start a notebook called `02_variables`.
+In the `src` folder, start a notebook called `02_variables`.
 
 In the first cell, type:
 

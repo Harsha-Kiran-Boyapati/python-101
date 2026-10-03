@@ -37,7 +37,7 @@ def todo():
 
 ## Try it
 
-In the `scripts` folder, start a notebook called `07_functions`.
+In the `src` folder, start a notebook called `07_functions`.
 
 In the first cell, type:
 

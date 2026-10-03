@@ -75,7 +75,7 @@ What each line does:
 
 If `code .` says it isn't found, open VS Code yourself, choose **File → Open Folder**, and pick the `python-101` folder.
 
-Now make a folder inside it. In VS Code's file list on the left, click the **New Folder** button and name it `scripts`. Your notebooks and programs go there.
+Now make a folder inside it. In VS Code's file list on the left, click the **New Folder** button and name it `src`. Your notebooks and programs go there.
 
 ## Step 5: Check that Jupyter Notebook opens
 
@@ -87,7 +87,7 @@ Now make a folder inside it. In VS Code's file list on the left, click the **New
    ```
 
 3. Your web browser opens with Jupyter Notebook. If it doesn't, the terminal prints a link that starts with `http://localhost`. Copy it into your browser.
-4. The page that opens lists the files in your `python-101` folder, including your `scripts` folder. That's all you need to check.
+4. The page that opens lists the files in your `python-101` folder, including your `src` folder. That's all you need to check.
 5. To stop Jupyter Notebook, click in the terminal and press **Ctrl + C**. It may ask whether to shut down; type `y` and press Enter. Closing the browser tab on its own doesn't stop it.
 
 ## Step 6: One check for later

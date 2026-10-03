@@ -14,14 +14,14 @@ A **notebook** is a page made of **cells**. You type code into a cell, press **C
    uv run jupyter notebook
    ```
 
-3. Your web browser opens with a list of the files in your `scripts` folder. If it doesn't open, copy the link that starts with `http://localhost` from the terminal into your browser.
+3. Your web browser opens with a list of the files in your `src` folder. If it doesn't open, copy the link that starts with `http://localhost` from the terminal into your browser.
 
 **Keep that terminal open.** It is what's running Jupyter Notebook. If you close it, the notebook stops.
 
 ## Make your first notebook
 
-1. In the browser, double-click the `scripts` folder to open it. Then click **New**, then **Notebook**. If it asks which kernel to use, choose **Python 3 (ipykernel)**. (A *kernel* is the engine that runs your code.)
-2. Click the name **Untitled** at the top, change it to `01_hello`, and confirm. The notebook is now saved as `01_hello.ipynb` in your `scripts` folder.
+1. In the browser, double-click the `src` folder to open it. Then click **New**, then **Notebook**. If it asks which kernel to use, choose **Python 3 (ipykernel)**. (A *kernel* is the engine that runs your code.)
+2. Click the name **Untitled** at the top, change it to `01_hello`, and confirm. The notebook is now saved as `01_hello.ipynb` in your `src` folder.
 
 ## Try it
 
@@ -77,7 +77,7 @@ Something is missing or extra. Check that every opening quote and bracket has a 
 Python cares about capital letters. It must be `print`, all lowercase.
 
 **The page stopped working.**
-The terminal running Jupyter Notebook was closed. Open a new terminal, run the two commands above again, then open your `scripts` folder and click `01_hello.ipynb`.
+The terminal running Jupyter Notebook was closed. Open a new terminal, run the two commands above again, then open your `src` folder and click `01_hello.ipynb`.
 
 **To stop Jupyter Notebook:** click in the terminal and press **Ctrl + C**. It may ask whether to shut down; type `y` and press Enter.
 

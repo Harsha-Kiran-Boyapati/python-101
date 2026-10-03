@@ -16,7 +16,7 @@ As with `if`, the first line of a loop ends with a colon, and the lines that rep
 
 ## Try it
 
-In the `scripts` folder, start a notebook called `06_loops`.
+In the `src` folder, start a notebook called `06_loops`.
 
 In the first cell, type:
 

@@ -27,7 +27,7 @@ You see a JSON response:
 }
 ```
 
-Now the same request from Python. In the `scripts` folder, start a notebook called `21_web`. In the first cell, type:
+Now the same request from Python. In the `src` folder, start a notebook called `21_web`. In the first cell, type:
 
 ```python
 import requests
@@ -80,7 +80,7 @@ You see `404`.
 
 ## Build it
 
-In VS Code, create a new file in the `scripts` folder called `21_todos.py` and type:
+In VS Code, create a new file in the `src` folder called `21_todos.py` and type:
 
 ```python
 import requests
@@ -95,7 +95,7 @@ else:
     print("Not found")
 ```
 
-Save it and run it from a terminal in your `scripts` folder:
+Save it and run it from a terminal in your `src` folder:
 
 ```bash
 uv run 21_todos.py

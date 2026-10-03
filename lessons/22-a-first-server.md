@@ -24,7 +24,7 @@ In a terminal inside your project folder, install FastAPI:
 uv add "fastapi[standard]"
 ```
 
-In the `scripts` folder, create a new file called `22_server.py` and type:
+In the `src` folder, create a new file called `22_server.py` and type:
 
 ```python
 from fastapi import FastAPI
@@ -36,7 +36,7 @@ def home():
     return {"message": "Hello from my server"}
 ```
 
-Run it from a terminal in your `scripts` folder:
+Run it from a terminal in your `src` folder:
 
 ```bash
 uv run fastapi dev 22_server.py
@@ -70,7 +70,7 @@ curl http://127.0.0.1:8000/about
 
 You see `{"name":"Asha","town":"Anantapur"}`.
 
-Your server can be called from Python too. With the server still running, create a file in the `scripts` folder called `22_ask_server.py` and type:
+Your server can be called from Python too. With the server still running, create a file in the `src` folder called `22_ask_server.py` and type:
 
 ```python
 import requests
@@ -79,7 +79,7 @@ response = requests.get("http://127.0.0.1:8000/about")
 print(response.json())
 ```
 
-Run it from the second terminal, in your `scripts` folder:
+Run it from the second terminal, in your `src` folder:
 
 ```bash
 uv run 22_ask_server.py

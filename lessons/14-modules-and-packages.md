@@ -17,7 +17,7 @@ A **package** is a folder of modules that is installed together. Packages that d
 
 ## Try it
 
-In the `scripts` folder, start a notebook called `14_modules`.
+In the `src` folder, start a notebook called `14_modules`.
 
 In the first cell, type:
 
@@ -59,7 +59,7 @@ print("two")
 
 You see `one`, then a one-second pause, then `two`.
 
-Now write a module of your own. In VS Code, create a new file in your `scripts` folder called `greetings.py`, and type:
+Now write a module of your own. In VS Code, create a new file in your `src` folder called `greetings.py`, and type:
 
 ```python
 TITLE = "Welcome"

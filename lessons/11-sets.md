@@ -21,7 +21,7 @@ Sets are good for three jobs:
 
 ## Try it
 
-In the `scripts` folder, start a notebook called `11_sets`.
+In the `src` folder, start a notebook called `11_sets`.
 
 In the first cell, type:
 

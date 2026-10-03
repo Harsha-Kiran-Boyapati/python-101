@@ -19,13 +19,13 @@ with open("../data/notes.txt", "w") as file:
 
 `file.write` puts text into the file, and `\n` starts a new line. `file.read()` gives back all the text in the file.
 
-A file name on its own, like `"notes.txt"`, means a file in the folder the program runs from. `"../data/notes.txt"` means a file called `notes.txt` inside the `data` folder. The `..` stands for the folder above the one the program runs from, and `data` sits next to `scripts`.
+A file name on its own, like `"notes.txt"`, means a file in the folder the program runs from. `"../data/notes.txt"` means a file called `notes.txt` inside the `data` folder. The `..` stands for the folder above the one the program runs from, and `data` sits next to `src`.
 
 ## Try it
 
-In the `scripts` folder, start a notebook called `15_files`.
+In the `src` folder, start a notebook called `15_files`.
 
-Also make a folder called `data` in your `python-101` folder, next to `scripts`. Your files will go there. `open` creates files but not folders, so the folder has to exist first. In a path, use a forward slash, `/`, even on Windows.
+Also make a folder called `data` in your `python-101` folder, next to `src`. Your files will go there. `open` creates files but not folders, so the folder has to exist first. In a path, use a forward slash, `/`, even on Windows.
 
 Write two lines into a file:
 
@@ -84,7 +84,7 @@ You see `No such file yet`.
 
 ## Build it
 
-In the `scripts` folder, create a new file called `15_notes.py` and type:
+In the `src` folder, create a new file called `15_notes.py` and type:
 
 ```python
 note = input("Write a note: ")
@@ -97,7 +97,7 @@ with open("../data/my_notes.txt") as file:
         print(line.strip())
 ```
 
-Run it from a terminal in your `scripts` folder:
+Run it from a terminal in your `src` folder:
 
 ```bash
 uv run 15_notes.py

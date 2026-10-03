@@ -21,7 +21,7 @@ You can also **raise** an error yourself, with `raise`, when a function is given
 
 ## Try it
 
-In the `scripts` folder, start a notebook called `09_errors`.
+In the `src` folder, start a notebook called `09_errors`.
 
 In the first cell, type:
 
@@ -101,7 +101,7 @@ Run it twice: once with `abc`, and once with `12`. With `abc` you see the messag
 
 ## Build it
 
-In the `scripts` folder, create a new file called `09_safe_guess.py`. It is the game from Lesson 8 with `ask_number` added above `play`, and a check for `None` inside the loop:
+In the `src` folder, create a new file called `09_safe_guess.py`. It is the game from Lesson 8 with `ask_number` added above `play`, and a check for `None` inside the loop:
 
 ```python
 import random

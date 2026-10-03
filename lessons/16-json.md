@@ -78,7 +78,7 @@ The `s` in `dumps` and `loads` stands for "string".
 
 ## Try it
 
-In the `scripts` folder, start a notebook called `16_json_data`.
+In the `src` folder, start a notebook called `16_json_data`.
 
 Turn a dictionary into JSON text and back:
 
@@ -161,7 +161,7 @@ You see `[72, 85, 90]`. A new file called `student.json` appears in your `data` 
 
 ## Build it
 
-In the `scripts` folder, create a new file called `16_contacts.py` and type:
+In the `src` folder, create a new file called `16_contacts.py` and type:
 
 ```python
 import json
@@ -184,7 +184,7 @@ for contact in contacts:
     print(contact["name"], "from", contact["town"])
 ```
 
-Run it from a terminal in your `scripts` folder:
+Run it from a terminal in your `src` folder:
 
 ```bash
 uv run 16_contacts.py
