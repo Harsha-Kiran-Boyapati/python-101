@@ -8,6 +8,8 @@ You can define a class of your own. A class defines a new type: what its values 
 
 A value of a class is called an **instance** of that class. `"Asha"` is an instance of `str`, and `5` is an instance of `int`. To **create an instance** of a class you wrote yourself, call the class like a function.
 
+An instance is also called an **object**, and you will meet both words. Python's error messages use "object", as in `'Todo' object has no attribute`. In this course we say instance. Working with classes and instances is at the heart of **object-oriented programming**, often shortened to OOP.
+
 ```python
 class Todo:
     def __init__(self, title):
