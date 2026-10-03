@@ -39,7 +39,7 @@ Class methods are useful for working with class variables, and for creating inst
 
 ## Try it
 
-Start a notebook called `classlevel`.
+Start a notebook called `class_level`.
 
 Class variables first:
 

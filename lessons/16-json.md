@@ -78,7 +78,7 @@ The `s` in `dumps` and `loads` stands for "string".
 
 ## Try it
 
-Start a notebook called `jsondata`.
+Start a notebook called `json_data`.
 
 Turn a dictionary into JSON text and back:
 
