@@ -86,7 +86,7 @@ You see `310`, `90` and `60`.
 A list can hold text too:
 
 ```python
-names = ["Asha", "Ravi", "Meena"]
+names = ["Harsha", "Ravi", "Meena"]
 for name in names:
     print(f"Hello, {name}!")
 ```

@@ -94,7 +94,7 @@ class Student:
     def how_many(cls):
         return cls.count
 
-first = Student("Asha")
+first = Student("Harsha")
 second = Student("Ravi")
 print(Student.count)
 print(Student.how_many())

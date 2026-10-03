@@ -7,7 +7,7 @@ A file holds text, so to save a dictionary or a list, you first turn it into tex
 A string, in double quotes:
 
 ```json
-"Asha"
+"Harsha"
 ```
 
 A number:
@@ -35,14 +35,14 @@ An **array**, a list of values in square brackets:
 An **object**, pairs of a key and a value in curly brackets:
 
 ```json
-{"name": "Asha", "age": 15}
+{"name": "Harsha", "age": 15}
 ```
 
 Arrays and objects can hold other arrays and objects, so JSON nests:
 
 ```json
 {
-  "name": "Asha",
+  "name": "Harsha",
   "marks": [72, 85, 90],
   "address": {"town": "Anantapur", "pin": "515001"},
   "scholarship": null
@@ -51,7 +51,7 @@ Arrays and objects can hold other arrays and objects, so JSON nests:
 
 The rules:
 
-- A key is always a string in double quotes. `{"name": "Asha"}` is valid. `{name: "Asha"}` is not.
+- A key is always a string in double quotes. `{"name": "Harsha"}` is valid. `{name: "Harsha"}` is not.
 - A value can be a string, a number, `true`, `false`, `null`, an array or an object.
 - Strings use double quotes only. Single quotes are not valid JSON.
 - There is no comma after the last item, and no comments.
@@ -85,7 +85,7 @@ Turn a dictionary into JSON text and back:
 ```python
 import json
 
-student = {"name": "Asha", "town": "Anantapur", "marks": [72, 85, 90]}
+student = {"name": "Harsha", "town": "Anantapur", "marks": [72, 85, 90]}
 text = json.dumps(student)
 print(text)
 print(type(text))
@@ -99,7 +99,7 @@ print(data["name"])
 print(type(data))
 ```
 
-You see `Asha` and `<class 'dict'>`.
+You see `Harsha` and `<class 'dict'>`.
 
 See how Python values change:
 
@@ -122,7 +122,7 @@ You see `{"1": "one"}`, then `{'1': 'one'}`. Both times the key is the string `"
 An object inside an object comes back as a dictionary inside a dictionary. Use one key after another to reach into it:
 
 ```python
-data = json.loads('{"name": "Asha", "address": {"town": "Anantapur"}}')
+data = json.loads('{"name": "Harsha", "address": {"town": "Anantapur"}}')
 print(data["address"]["town"])
 ```
 
@@ -140,7 +140,7 @@ Lists and dictionaries nest. This is a list of dictionaries:
 
 ```python
 students = [
-    {"name": "Asha", "marks": [72, 85]},
+    {"name": "Harsha", "marks": [72, 85]},
     {"name": "Ravi", "marks": [60, 90]},
 ]
 print(json.dumps(students))
@@ -190,12 +190,12 @@ Run it from a terminal in your `src` folder:
 uv run 16_contacts.py
 ```
 
-Answer `Asha` and `Anantapur`. You see `1 contacts saved:` and `Asha from Anantapur`. Run it again with `Ravi` and `Kadapa`, and you see both contacts.
+Answer `Harsha` and `Anantapur`. You see `1 contacts saved:` and `Harsha from Anantapur`. Run it again with `Ravi` and `Kadapa`, and you see both contacts.
 
 Now open `contacts.json` from your `data` folder in VS Code. It holds your list of dictionaries as JSON text:
 
 ```
-[{"name": "Asha", "town": "Anantapur"}, {"name": "Ravi", "town": "Kadapa"}]
+[{"name": "Harsha", "town": "Anantapur"}, {"name": "Ravi", "town": "Kadapa"}]
 ```
 
 The first time, there is no file, so the `except` starts with an empty list. Each run loads the list, adds a dictionary, and saves the list again.

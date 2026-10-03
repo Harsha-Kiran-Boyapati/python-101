@@ -2,7 +2,7 @@
 
 ## The idea
 
-A **string** is text: a value written inside quotes. Single or double quotes both work, as long as the closing quote matches the opening one: `'Asha'` or `"Asha"`.
+A **string** is text: a value written inside quotes. Single or double quotes both work, as long as the closing quote matches the opening one: `'Harsha'` or `"Harsha"`.
 
 Four things you can do with strings:
 
@@ -27,34 +27,34 @@ Run the cell. Both lines print `Hello`.
 Joining strings:
 
 ```python
-first = "Asha"
+first = "Harsha"
 last = "Rao"
 print(first + last)
 print(first + " " + last)
 ```
 
-You see `AshaRao`, then `Asha Rao`. `+` joins exactly what you give it, so the space has to be a string of its own.
+You see `HarshaRao`, then `Harsha Rao`. `+` joins exactly what you give it, so the space has to be a string of its own.
 
 Length and case:
 
 ```python
-name = "Asha"
+name = "Harsha"
 print(len(name))
 print(name.upper())
 print(name.lower())
 ```
 
-You see `4`, `ASHA` and `asha`.
+You see `6`, `HARSHA` and `harsha`.
 
 An f-string:
 
 ```python
-name = "Asha"
+name = "Harsha"
 town = "Anantapur"
 print(f"Hello, {name} from {town}!")
 ```
 
-You see `Hello, Asha from Anantapur!`. Python replaces `{name}` and `{town}` with their values.
+You see `Hello, Harsha from Anantapur!`. Python replaces `{name}` and `{town}` with their values.
 
 An f-string also works with numbers, which `+` does not:
 
@@ -63,7 +63,7 @@ age = 15
 print(f"{name} is {age} years old")
 ```
 
-You see `Asha is 15 years old`. `name + age` would give a `TypeError`, because `+` only joins text to text.
+You see `Harsha is 15 years old`. `name + age` would give a `TypeError`, because `+` only joins text to text.
 
 ## Build it
 
@@ -76,11 +76,11 @@ print(f"Hello, {name.upper()}!")
 print(f"{name} has {len(name)} letters and lives in {town}.")
 ```
 
-Answer `Asha` and `Anantapur`. You see:
+Answer `Harsha` and `Anantapur`. You see:
 
 ```
-Hello, ASHA!
-Asha has 4 letters and lives in Anantapur.
+Hello, HARSHA!
+Harsha has 6 letters and lives in Anantapur.
 ```
 
 ## Exercise

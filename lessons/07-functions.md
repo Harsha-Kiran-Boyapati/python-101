@@ -15,7 +15,7 @@ def greet(name):
 - `name` is a **parameter**: a variable that gets its value each time the function runs.
 - The line ends with a colon, and the lines inside the function are indented, as with `if` and loops.
 
-Defining a function does not run it. To run it, **call** it: `greet("Asha")`. The value you give, `"Asha"`, is the **argument**.
+Defining a function does not run it. To run it, **call** it: `greet("Harsha")`. The value you give, `"Harsha"`, is the **argument**.
 
 `return` sends a value back to the place that called the function, so you can store it or use it:
 
@@ -45,11 +45,11 @@ In the first cell, type:
 def greet(name):
     print(f"Hello, {name}!")
 
-greet("Asha")
+greet("Harsha")
 greet("Ravi")
 ```
 
-Run the cell. You see `Hello, Asha!` and `Hello, Ravi!`. You wrote the function once and called it twice.
+Run the cell. You see `Hello, Harsha!` and `Hello, Ravi!`. You wrote the function once and called it twice.
 
 A function can take more than one parameter and return a result:
 

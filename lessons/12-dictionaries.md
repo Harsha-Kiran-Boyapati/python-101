@@ -5,10 +5,10 @@
 A **dictionary** holds pairs: a **key** and its **value**. You look a value up by its key, not by its position. You write it in curly brackets, with a colon between each key and its value:
 
 ```python
-student = {"name": "Asha", "town": "Anantapur", "age": 15}
+student = {"name": "Harsha", "town": "Anantapur", "age": 15}
 ```
 
-`student["name"]` is `"Asha"`. Keys are usually text, and each key can appear only once. Its type is `dict`.
+`student["name"]` is `"Harsha"`. Keys are usually text, and each key can appear only once. Its type is `dict`.
 
 Dictionaries and lists combine. A list of dictionaries holds many records, and that is the shape most data from websites has.
 
@@ -19,7 +19,7 @@ In the `src` folder, start a notebook called `12_dictionaries`.
 In the first cell, type:
 
 ```python
-student = {"name": "Asha", "town": "Anantapur", "age": 15}
+student = {"name": "Harsha", "town": "Anantapur", "age": 15}
 print(student)
 print(type(student))
 ```
@@ -33,7 +33,7 @@ print(student["name"])
 print(student["town"])
 ```
 
-You see `Asha` and `Anantapur`.
+You see `Harsha` and `Anantapur`.
 
 Change a value and add a new pair:
 
@@ -61,7 +61,7 @@ print(student.get("phone", "not given"))
 print(student.get("name", "not given"))
 ```
 
-You see `not given` and `Asha`.
+You see `not given` and `Harsha`.
 
 Loop over every key and value with `.items()`:
 
@@ -76,7 +76,7 @@ A list of dictionaries:
 
 ```python
 students = [
-    {"name": "Asha", "town": "Anantapur"},
+    {"name": "Harsha", "town": "Anantapur"},
     {"name": "Ravi", "town": "Kadapa"},
 ]
 print(len(students))
@@ -84,7 +84,7 @@ for s in students:
     print(f"{s['name']} lives in {s['town']}")
 ```
 
-You see `2`, then `Asha lives in Anantapur` and `Ravi lives in Kadapa`.
+You see `2`, then `Harsha lives in Anantapur` and `Ravi lives in Kadapa`.
 
 ## Exercise
 

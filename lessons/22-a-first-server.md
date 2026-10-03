@@ -59,7 +59,7 @@ Add a second endpoint to `22_server.py`, below the first:
 ```python
 @app.get("/about")
 def about():
-    return {"name": "Asha", "town": "Anantapur"}
+    return {"name": "Harsha", "town": "Anantapur"}
 ```
 
 Save the file. The server reloads by itself. Request it:
@@ -68,7 +68,7 @@ Save the file. The server reloads by itself. Request it:
 curl http://127.0.0.1:8000/about
 ```
 
-You see `{"name":"Asha","town":"Anantapur"}`.
+You see `{"name":"Harsha","town":"Anantapur"}`.
 
 Your server can be called from Python too. With the server still running, create a file in the `src` folder called `22_ask_server.py` and type:
 
@@ -85,7 +85,7 @@ Run it from the second terminal, in your `src` folder:
 uv run 22_ask_server.py
 ```
 
-You see `{'name': 'Asha', 'town': 'Anantapur'}`. This is the same `requests` code as Lesson 21, now talking to your own server.
+You see `{'name': 'Harsha', 'town': 'Anantapur'}`. This is the same `requests` code as Lesson 21, now talking to your own server.
 
 To stop the server, click in its terminal and press **Ctrl + C**.
 

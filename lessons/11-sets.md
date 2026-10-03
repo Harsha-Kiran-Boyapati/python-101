@@ -59,14 +59,14 @@ You see `True`, `False`, then `{1, 2, 3, 7}`. Adding `2` changed nothing, becaus
 Combine two sets:
 
 ```python
-cricket = {"Asha", "Ravi", "Kiran"}
+cricket = {"Harsha", "Ravi", "Kiran"}
 chess = {"Ravi", "Meena"}
 print(cricket | chess)
 print(cricket & chess)
 print(cricket - chess)
 ```
 
-You see everyone, then `Ravi` alone, then `Asha` and `Kiran`. A set has no order, so you may see the names in a different order from this.
+You see everyone, then `Ravi` alone, then `Harsha` and `Kiran`. A set has no order, so you may see the names in a different order from this.
 
 ## Exercise
 

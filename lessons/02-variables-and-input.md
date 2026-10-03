@@ -2,10 +2,10 @@
 
 ## The idea
 
-A **variable** is a name that holds a value. This stores the text `Asha` under the name `name`:
+A **variable** is a name that holds a value. This stores the text `Harsha` under the name `name`:
 
 ```python
-name = "Asha"
+name = "Harsha"
 ```
 
 Here `=` does not mean "equals". It means "store this value in that name". After that, you can use `name` anywhere you would use the value.
@@ -19,11 +19,11 @@ In the `src` folder, start a notebook called `02_variables`.
 In the first cell, type:
 
 ```python
-name = "Asha"
+name = "Harsha"
 print(name)
 ```
 
-Run the cell. Below it you see `Asha`. Change `Asha` to another name and run it again.
+Run the cell. Below it you see `Harsha`. Change `Harsha` to another name and run it again.
 
 Now replace both lines with:
 

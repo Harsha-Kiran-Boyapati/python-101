@@ -73,10 +73,10 @@ Save it. Back in the notebook:
 ```python
 import greetings
 print(greetings.TITLE)
-print(greetings.greet("Asha"))
+print(greetings.greet("Harsha"))
 ```
 
-You see `Welcome` and `Hello, Asha!`. Your module holds a value and a function. The notebook found `greetings.py` because it is in the same folder. If you change the file after importing it, choose **Kernel → Restart** and import it again.
+You see `Welcome` and `Hello, Harsha!`. Your module holds a value and a function. The notebook found `greetings.py` because it is in the same folder. If you change the file after importing it, choose **Kernel → Restart** and import it again.
 
 Now a package. `requests` is not part of Python, so your project has to list it. Open a new terminal in VS Code (**Terminal → New Terminal**) and run:
 

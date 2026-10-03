@@ -6,7 +6,7 @@ In Lesson 3 you saw that a type is the set of all possible values of one kind. `
 
 You can define a class of your own. A class defines a new type: what its values hold, and how they are made. By convention, class names start with a capital letter. Python doesn't require it, but programmers follow it so that code is easy to read.
 
-A value of a class is called an **instance** of that class. `"Asha"` is an instance of `str`, and `5` is an instance of `int`. To **create an instance** of a class you wrote yourself, call the class like a function.
+A value of a class is called an **instance** of that class. `"Harsha"` is an instance of `str`, and `5` is an instance of `int`. To **create an instance** of a class you wrote yourself, call the class like a function.
 
 An instance is also called an **object**, and you will meet both words. Python's error messages use "object", as in `'Todo' object has no attribute`. In this course we say instance. Working with classes and instances is at the heart of **object-oriented programming**, often shortened to OOP.
 
@@ -33,9 +33,9 @@ In the `src` folder, start a notebook called `17_classes`.
 You have already worked with instances of built-in classes. `isinstance` asks whether a value is an instance of a class:
 
 ```python
-print(isinstance("Asha", str))
+print(isinstance("Harsha", str))
 print(isinstance(5, str))
-print(type("Asha"))
+print(type("Harsha"))
 ```
 
 You see `True`, `False` and `<class 'str'>`.
@@ -94,12 +94,12 @@ class Student:
         self.name = name
         self.marks = marks
 
-student = Student("Asha", [72, 85, 90])
+student = Student("Harsha", [72, 85, 90])
 print(student.name)
 print(student.marks)
 ```
 
-You see `Asha` and `[72, 85, 90]`.
+You see `Harsha` and `[72, 85, 90]`.
 
 ## Exercise
 

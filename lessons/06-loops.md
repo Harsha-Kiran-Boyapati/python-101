@@ -46,7 +46,7 @@ You see `5, 4, 3, 2, 1`.
 A string is a sequence of characters, so you can loop over one:
 
 ```python
-for letter in "Asha":
+for letter in "Harsha":
     print(letter)
 ```
 

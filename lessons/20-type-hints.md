@@ -5,7 +5,7 @@
 In Lesson 3 you saw that a type is the set of all possible values of one kind. A **type hint** says which type a variable, a parameter, or a return value is meant to have. You write it after a colon, or after `->` for a return value.
 
 ```python
-name: str = "Asha"
+name: str = "Harsha"
 
 def add(a: int, b: int) -> int:
     return a + b
@@ -26,13 +26,13 @@ Start a notebook called `20_type_hints` in the `src` folder.
 Hints on variables:
 
 ```python
-name: str = "Asha"
+name: str = "Harsha"
 age: int = 15
 marks: list[int] = [72, 85, 90]
 print(name, age, marks)
 ```
 
-You see `Asha 15 [72, 85, 90]`.
+You see `Harsha 15 [72, 85, 90]`.
 
 Hints on a function:
 
@@ -67,10 +67,10 @@ A function that returns nothing:
 def show(name: str) -> None:
     print(f"Hello, {name}!")
 
-show("Asha")
+show("Harsha")
 ```
 
-You see `Hello, Asha!`.
+You see `Hello, Harsha!`.
 
 A function that returns a number or `None`, like `ask_number` in Lesson 9:
 

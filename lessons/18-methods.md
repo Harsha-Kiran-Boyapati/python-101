@@ -144,7 +144,7 @@ class Student:
     def highest(self):
         return max(self.marks)
 
-student = Student("Asha", [72, 85, 90])
+student = Student("Harsha", [72, 85, 90])
 print(student.total())
 print(student.highest())
 ```
@@ -155,7 +155,7 @@ You see `247` and `90`.
 
 1. Add a method `reset` to `Todo` that sets `done` back to `False`.
 2. Add a method `passed` to `Student` that returns `True` when the highest mark is at least `40`.
-3. Add a `__str__` method to `Student` that returns text like `Asha: 247`.
+3. Add a `__str__` method to `Student` that returns text like `Harsha: 247`.
 4. Write a class `Dice` with an instance variable `sides` and a method `roll` that returns a random number from `1` to `sides`. Create two instances with different numbers of sides, and roll each one.
 
 ## Left out on purpose
