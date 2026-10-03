@@ -1,0 +1,3 @@
+Hello from a file
+Second line
+Third line
