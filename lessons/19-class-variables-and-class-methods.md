@@ -1,4 +1,4 @@
-# Lesson 19: Class variables
+# Lesson 19: Class variables and class methods
 
 ## The idea
 
@@ -18,9 +18,30 @@ Here `sides` is a class variable and `name` is an instance variable. You can rea
 
 Use a class variable for something that is the same for every instance, such as a fixed value, or a count of how many instances have been created.
 
+A method you have written so far is an **instance method**: it works on one instance, and its first parameter is `self`. A **class method** works on the class instead, and its first parameter is `cls`, which is the class itself. You mark it with `@classmethod` on the line above:
+
+```python
+class Student:
+    count = 0
+
+    def __init__(self, name):
+        self.name = name
+        Student.count = Student.count + 1
+
+    @classmethod
+    def how_many(cls):
+        return cls.count
+```
+
+The `@classmethod` line is a **decorator**. For now, read it as a label that changes how the method under it works. You call a class method through the class: `Student.how_many()`.
+
+Class methods are useful for working with class variables, and for creating instances in a different way, because `cls` can be called to create an instance, just like the class name.
+
 ## Try it
 
-Start a notebook called `classvariables`.
+Start a notebook called `classlevel`.
+
+Class variables first:
 
 ```python
 class Dice:
@@ -59,7 +80,7 @@ print(Dice.sides)
 
 You see `20`, `8` and `8`. Assigning through `red` did not change the class variable. It created a new instance variable called `sides` on `red`, which hides the class variable for that one instance.
 
-A class variable can count instances. Name the class when you change it:
+A class variable can count instances, and a class method can report the count:
 
 ```python
 class Student:
@@ -69,23 +90,47 @@ class Student:
         self.name = name
         Student.count = Student.count + 1
 
+    @classmethod
+    def how_many(cls):
+        return cls.count
+
 first = Student("Asha")
 second = Student("Ravi")
 print(Student.count)
+print(Student.how_many())
 ```
 
-You see `2`. Each time an instance is created, `__init__` adds one to the class variable.
+You see `2` twice. `__init__` adds one to the class variable each time an instance is created, and `how_many` reads it through `cls`.
+
+A class method can also create instances for you. Here `standard` makes a six-sided die:
+
+```python
+class Die:
+    def __init__(self, sides):
+        self.sides = sides
+
+    @classmethod
+    def standard(cls):
+        return cls(6)
+
+d = Die.standard()
+print(d.sides)
+print(isinstance(d, Die))
+```
+
+You see `6` and `True`. Inside a class method, `cls(6)` creates an instance of the class, exactly as `Die(6)` would.
 
 ## Exercise
 
 1. Add a class variable `school` to `Student`, set to the name of your school. Print it through two different instances.
-2. Make `Dice` count how many instances have been created, and print the count after creating three.
+2. Make `Dice` count how many instances have been created, and add a class method that returns the count. Create three instances and print it.
 3. After `red.sides = 20`, set `Dice.sides = 10`. Which of `red.sides` and `blue.sides` change? Work it out first, then run it.
-4. Add a method to `Student` that returns the class variable `school`.
+4. Add a class method `d20` to `Die` that returns a die with `20` sides.
+5. Add a class method `reset_count` to `Student` that sets `count` back to `0`.
 
 ## Left out on purpose
 
-We didn't cover methods that belong to the class instead of an instance, or class variables that hold a list or dictionary, which are shared by every instance. Those come when a project needs them.
+We didn't cover methods that need neither an instance nor the class, called static methods, or class variables that hold a list or dictionary, which are shared by every instance. Those come when a project needs them.
 
 ## Stuck?
 
@@ -99,7 +144,10 @@ That instance has its own instance variable with the same name, which hides the 
 The class has no class variable with that name. Check the spelling, and check that it is written in the class, outside any method.
 
 **`NameError: name 'count' is not defined`**
-Inside a method, a class variable needs the class name in front of it: `Student.count`.
+Inside a method, a class variable needs the class name or `cls` in front of it: `Student.count` or `cls.count`.
+
+**`TypeError: Student.how_many() missing 1 required positional argument: 'cls'`**
+The `@classmethod` line above the method is missing.
 
 ---
 

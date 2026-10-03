@@ -12,7 +12,7 @@ def home():
     return {"message": "Hello from my server"}
 ```
 
-The `@app.get("/")` line is a **decorator**. For now, read it as a label that connects an address to the function under it: when a `GET` request arrives at `/`, run `home`. Whatever the function returns is sent back as JSON, so returning a dictionary sends a JSON object.
+The `@app.get("/")` line is a **decorator**, like the `@classmethod` line in Lesson 19. For now, read it as a label that connects an address to the function under it: when a `GET` request arrives at `/`, run `home`. Whatever the function returns is sent back as JSON, so returning a dictionary sends a JSON object.
 
 Your server runs on your own computer. Its address is `127.0.0.1`, which means "this computer", followed by a port number, `8000`. `localhost` means the same thing.
 

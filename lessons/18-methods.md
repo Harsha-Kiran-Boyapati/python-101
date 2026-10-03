@@ -181,4 +181,4 @@ An instance created before you changed the class doesn't have the new method. Ru
 
 ---
 
-Next: [Lesson 19: Class variables](19-class-variables.md)
+Next: [Lesson 19: Class variables and class methods](19-class-variables-and-class-methods.md)
