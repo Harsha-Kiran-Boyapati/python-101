@@ -21,7 +21,7 @@ A request also has a **method**, which says what you want done. The four main me
 
 `POST` and `PUT` send data along with the request, in its **body**. Typing an address into a browser always sends `GET`. So does `curl`, unless you tell it otherwise.
 
-A response has three parts: a **status code**, a number saying how it went; **headers**, extra information such as what kind of data the body holds; and the **body**, the data itself. The first digit of a status code tells you the kind of outcome:
+A response has three parts: a **status code**, a number saying how it went; **headers**, extra information about the response; and the **body**, the data itself. The header to know is `content-type`. It names the kind of data in the body, such as `application/json` for JSON or `text/html` for a web page, so the client knows how to read it. The first digit of a status code tells you the kind of outcome:
 
 - `2xx`: it worked. `200` is OK, and `201` is Created.
 - `4xx`: the request was wrong. `404` is Not Found.
@@ -81,7 +81,7 @@ content-type: application/json; charset=utf-8
   ...
 ```
 
-The first line is the status line: the HTTP version, then the status code. It may say `HTTP/1.1`, which is the same idea. Each line below it is a header, written `name: value`. There are many, and you can ignore all but `content-type`, which says the body is JSON. A blank line comes next, then the body. Run the same command on `https://example.com` and `content-type` says `text/html`.
+The first line is the status line: the HTTP version, then the status code. It may say `HTTP/1.1`, which is the same idea. Each line below it is a header, written `name: value`. There are many, and you can ignore all but `content-type`. Here it says `application/json`, so the body is JSON. (`charset=utf-8` says how the text is encoded. Ignore it.) A blank line comes next, then the body. Run the same command on `https://example.com` and `content-type` says `text/html`, so that body is a web page.
 
 Ask for something that doesn't exist:
 
