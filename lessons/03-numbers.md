@@ -15,7 +15,7 @@ Lesson 2 showed that `input` always gives back text. To use what someone typed a
 
 ## Try it
 
-Start a notebook called `numbers`.
+In the `scripts` folder, start a notebook called `03_numbers`.
 
 In the first cell, type:
 

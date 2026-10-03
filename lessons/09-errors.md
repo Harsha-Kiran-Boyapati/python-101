@@ -21,7 +21,7 @@ You can also **raise** an error yourself, with `raise`, when a function is given
 
 ## Try it
 
-Start a notebook called `errors`.
+In the `scripts` folder, start a notebook called `09_errors`.
 
 In the first cell, type:
 
@@ -101,7 +101,7 @@ Run it twice: once with `abc`, and once with `12`. With `abc` you see the messag
 
 ## Build it
 
-Create a new file called `safe_guess.py`. It is the game from Lesson 8 with `ask_number` added above `play`, and a check for `None` inside the loop:
+In the `scripts` folder, create a new file called `09_safe_guess.py`. It is the game from Lesson 8 with `ask_number` added above `play`, and a check for `None` inside the loop:
 
 ```python
 import random
@@ -135,7 +135,7 @@ while again == "y":
 
 When the guess is `None`, the loop's condition `guess != secret` is still true, so the game asks again. The checks inside `if guess is not None:` are skipped, so a bad entry is not counted as a guess.
 
-Run it with `uv run safe_guess.py` and type letters when it asks for a guess. The game says so and asks again, instead of crashing.
+Run it with `uv run 09_safe_guess.py` and type letters when it asks for a guess. The game says so and asks again, instead of crashing.
 
 ## Exercise
 

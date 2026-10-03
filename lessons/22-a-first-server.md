@@ -24,7 +24,7 @@ In a terminal inside your project folder, install FastAPI:
 uv add "fastapi[standard]"
 ```
 
-Create a new file called `server.py` and type:
+In the `scripts` folder, create a new file called `22_server.py` and type:
 
 ```python
 from fastapi import FastAPI
@@ -36,10 +36,10 @@ def home():
     return {"message": "Hello from my server"}
 ```
 
-Run it:
+Run it from a terminal in your `scripts` folder:
 
 ```bash
-uv run fastapi dev server.py
+uv run fastapi dev 22_server.py
 ```
 
 You see a line saying the server started at `http://127.0.0.1:8000`, and another giving the address of its documentation. **Keep this terminal open.** It is your server, and closing it stops it.
@@ -54,7 +54,7 @@ You see `{"message":"Hello from my server"}`. Your own program just answered a r
 
 Now open `http://127.0.0.1:8000/docs` in your browser. FastAPI builds this page for you. It lists every endpoint, and you can click one, choose **Try it out**, then **Execute** to send a request without typing anything.
 
-Add a second endpoint to `server.py`, below the first:
+Add a second endpoint to `22_server.py`, below the first:
 
 ```python
 @app.get("/about")
@@ -70,7 +70,7 @@ curl http://127.0.0.1:8000/about
 
 You see `{"name":"Asha","town":"Anantapur"}`.
 
-Your server can be called from Python too. With the server still running, create a file called `ask_server.py` and type:
+Your server can be called from Python too. With the server still running, create a file in the `scripts` folder called `22_ask_server.py` and type:
 
 ```python
 import requests
@@ -79,10 +79,10 @@ response = requests.get("http://127.0.0.1:8000/about")
 print(response.json())
 ```
 
-Run it from the second terminal:
+Run it from the second terminal, in your `scripts` folder:
 
 ```bash
-uv run ask_server.py
+uv run 22_ask_server.py
 ```
 
 You see `{'name': 'Asha', 'town': 'Anantapur'}`. This is the same `requests` code as Lesson 21, now talking to your own server.

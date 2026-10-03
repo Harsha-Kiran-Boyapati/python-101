@@ -37,7 +37,7 @@ An `if` can also sit inside another `if`. Indent the inner one a further four sp
 
 ## Try it
 
-Start a notebook called `branching`.
+In the `scripts` folder, start a notebook called `05_branching`.
 
 In the first cell, type:
 

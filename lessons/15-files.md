@@ -23,7 +23,7 @@ A file name on its own, like `"notes.txt"`, means a file in the folder the progr
 
 ## Try it
 
-Start a notebook called `files`.
+In the `scripts` folder, start a notebook called `15_files`.
 
 Write two lines into a file:
 
@@ -34,7 +34,7 @@ with open("notes.txt", "w") as file:
 print("saved")
 ```
 
-You see `saved`. A new file called `notes.txt` appears in your project folder. Open it in VS Code to see what's inside.
+You see `saved`. A new file called `notes.txt` appears in your `scripts` folder. Open it in VS Code to see what's inside.
 
 Read it back:
 
@@ -82,7 +82,7 @@ You see `No such file yet`.
 
 ## Build it
 
-Create a new file called `notes.py` and type:
+In the `scripts` folder, create a new file called `15_notes.py` and type:
 
 ```python
 note = input("Write a note: ")
@@ -95,10 +95,10 @@ with open("my_notes.txt") as file:
         print(line.strip())
 ```
 
-Run it from a terminal in your project folder:
+Run it from a terminal in your `scripts` folder:
 
 ```bash
-uv run notes.py
+uv run 15_notes.py
 ```
 
 Type a note. You see `All notes:` and your note. Run it again with another note, and you see both. The notes stay in `my_notes.txt` between runs.
@@ -106,8 +106,8 @@ Type a note. You see `All notes:` and your note. Run it again with another note,
 ## Exercise
 
 1. Write three lines of your own into a file, then read them back with a loop.
-2. Change `notes.py` so it numbers each note when it prints them.
-3. Delete `my_notes.txt` and run `notes.py` again. What happens, and why?
+2. Change `15_notes.py` so it numbers each note when it prints them.
+3. Delete `my_notes.txt` and run `15_notes.py` again. What happens, and why?
 4. Open a file that doesn't exist without `try`, and read the error.
 
 ## Left out on purpose

@@ -78,7 +78,7 @@ The `s` in `dumps` and `loads` stands for "string".
 
 ## Try it
 
-Start a notebook called `json_data`.
+In the `scripts` folder, start a notebook called `16_json_data`.
 
 Turn a dictionary into JSON text and back:
 
@@ -157,11 +157,11 @@ with open("student.json") as file:
 print(loaded["marks"])
 ```
 
-You see `[72, 85, 90]`. A new file called `student.json` appears in your project folder.
+You see `[72, 85, 90]`. A new file called `student.json` appears in your `scripts` folder.
 
 ## Build it
 
-Create a new file called `contacts.py` and type:
+In the `scripts` folder, create a new file called `16_contacts.py` and type:
 
 ```python
 import json
@@ -184,10 +184,10 @@ for contact in contacts:
     print(contact["name"], "from", contact["town"])
 ```
 
-Run it from a terminal in your project folder:
+Run it from a terminal in your `scripts` folder:
 
 ```bash
-uv run contacts.py
+uv run 16_contacts.py
 ```
 
 Answer `Asha` and `Anantapur`. You see `1 contacts saved:` and `Asha from Anantapur`. Run it again with `Ravi` and `Kadapa`, and you see both contacts.
@@ -205,7 +205,7 @@ The first time, there is no file, so the `except` starts with an empty list. Eac
 1. Save a list of three names with `json.dump`, then load it and print each name.
 2. Use `json.dumps` with `indent=2` on a dictionary of your own.
 3. Run `json.loads('{"x": 1, "y": [2, 3]}')` and print the second value of `y`.
-4. Delete `contacts.json` and run `contacts.py` again. What does it print, and why?
+4. Delete `contacts.json` and run `16_contacts.py` again. What does it print, and why?
 
 ## Left out on purpose
 

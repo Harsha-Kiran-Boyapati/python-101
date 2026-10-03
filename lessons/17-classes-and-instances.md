@@ -26,7 +26,7 @@ A dictionary like `{"title": "Buy milk", "done": False}` holds the same data. A 
 
 ## Try it
 
-Start a notebook called `classes`.
+In the `scripts` folder, start a notebook called `17_classes`.
 
 You have already worked with instances of built-in classes. `isinstance` asks whether a value is an instance of a class:
 

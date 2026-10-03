@@ -14,7 +14,7 @@ A list can change: you can add values, replace them, and loop over them. Its typ
 
 ## Try it
 
-Start a notebook called `lists`.
+In the `scripts` folder, start a notebook called `10_lists`.
 
 In the first cell, type:
 

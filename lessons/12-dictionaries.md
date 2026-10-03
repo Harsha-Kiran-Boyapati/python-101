@@ -14,7 +14,7 @@ Dictionaries and lists combine. A list of dictionaries holds many records, and t
 
 ## Try it
 
-Start a notebook called `dictionaries`.
+In the `scripts` folder, start a notebook called `12_dictionaries`.
 
 In the first cell, type:
 

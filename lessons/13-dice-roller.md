@@ -11,7 +11,7 @@ Write a program that rolls any number of dice, with any number of sides, and rep
 
 ## Build it
 
-Open your `python-101` folder in VS Code. Create a new file called `dice.py` and type:
+Open your `python-101` folder in VS Code. In the `scripts` folder, create a new file called `13_dice.py` and type:
 
 ```python
 import random
@@ -37,10 +37,10 @@ for face in range(1, sides + 1):
     print(face, "came up", counts.get(face, 0), "times")
 ```
 
-Save it, open a terminal in your project folder, and run it:
+Save it, open a terminal in your `scripts` folder, and run it:
 
 ```bash
-uv run dice.py
+uv run 13_dice.py
 ```
 
 Answer `6` sides and `10` dice. You see something like this, but your rolls will differ:
@@ -74,7 +74,7 @@ We didn't cover checking that the answers are sensible, or drawing a chart of th
 ## Stuck?
 
 **`can't open file ... No such file or directory`**
-The terminal is in the wrong folder, or the file name is different. Run `uv run dice.py` from the `python-101` folder.
+The terminal is in the wrong folder, or the file name is different. Run `uv run 13_dice.py` from the `scripts` folder.
 
 **`KeyError`**
 You used `counts[face]` for a face that never came up. Use `counts.get(face, 0)`.
