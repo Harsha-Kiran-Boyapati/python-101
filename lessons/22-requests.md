@@ -6,7 +6,7 @@
 
 ## Try it
 
-In the `src` folder, start a notebook called `22_web`. In the first cell, type:
+In the `src` folder, start a notebook called `22_requests`. In the first cell, type:
 
 ```python
 import requests
