@@ -28,12 +28,12 @@ Joining strings:
 
 ```python
 first = "Harsha"
-last = "Rao"
+last = "Kiran"
 print(first + last)
 print(first + " " + last)
 ```
 
-You see `HarshaRao`, then `Harsha Rao`. `+` joins exactly what you give it, so the space has to be a string of its own.
+You see `HarshaKiran`, then `Harsha Kiran`. `+` joins exactly what you give it, so the space has to be a string of its own.
 
 Length and case:
 

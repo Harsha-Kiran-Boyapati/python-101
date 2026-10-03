@@ -90,13 +90,13 @@ Type a wrong password a few times, then `python`. It asks again after every wron
 Use `break` to stop a loop early. This prints the letters of a name, but stops at the space:
 
 ```python
-for letter in "Harsha Rao":
+for letter in "Harsha Kiran":
     if letter == " ":
         break
     print(letter)
 ```
 
-You see `H`, `a`, `r`, `s`, `h`, `a`, one per line. When `letter` is a space, `break` ends the loop, so `Rao` is never printed.
+You see `H`, `a`, `r`, `s`, `h`, `a`, one per line. When `letter` is a space, `break` ends the loop, so `Kiran` is never printed.
 
 ## Build it
 
