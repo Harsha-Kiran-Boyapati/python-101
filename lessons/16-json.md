@@ -149,10 +149,10 @@ print(json.dumps(students))
 Save to a file and load it back:
 
 ```python
-with open("data/student.json", "w") as file:
+with open("../data/student.json", "w") as file:
     json.dump(student, file)
 
-with open("data/student.json") as file:
+with open("../data/student.json") as file:
     loaded = json.load(file)
 print(loaded["marks"])
 ```
@@ -167,7 +167,7 @@ In the `scripts` folder, create a new file called `16_contacts.py` and type:
 import json
 
 try:
-    with open("data/contacts.json") as file:
+    with open("../data/contacts.json") as file:
         contacts = json.load(file)
 except FileNotFoundError:
     contacts = []
@@ -176,7 +176,7 @@ name = input("Name: ")
 town = input("Town: ")
 contacts.append({"name": name, "town": town})
 
-with open("data/contacts.json", "w") as file:
+with open("../data/contacts.json", "w") as file:
     json.dump(contacts, file)
 
 print(f"{len(contacts)} contacts saved:")
@@ -192,7 +192,7 @@ uv run 16_contacts.py
 
 Answer `Asha` and `Anantapur`. You see `1 contacts saved:` and `Asha from Anantapur`. Run it again with `Ravi` and `Kadapa`, and you see both contacts.
 
-Now open `data/contacts.json` in VS Code. It holds your list of dictionaries as JSON text:
+Now open `contacts.json` from your `data` folder in VS Code. It holds your list of dictionaries as JSON text:
 
 ```
 [{"name": "Asha", "town": "Anantapur"}, {"name": "Ravi", "town": "Kadapa"}]
@@ -205,7 +205,7 @@ The first time, there is no file, so the `except` starts with an empty list. Eac
 1. Save a list of three names with `json.dump`, then load it and print each name.
 2. Use `json.dumps` with `indent=2` on a dictionary of your own.
 3. Run `json.loads('{"x": 1, "y": [2, 3]}')` and print the second value of `y`.
-4. Delete `data/contacts.json` and run `16_contacts.py` again. What does it print, and why?
+4. Delete `contacts.json` from your `data` folder and run `16_contacts.py` again. What does it print, and why?
 
 ## Left out on purpose
 
