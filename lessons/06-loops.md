@@ -14,6 +14,8 @@ A `while` loop repeats code for as long as a condition is true. It uses the same
 
 As with `if`, the first line of a loop ends with a colon, and the lines that repeat go under it, indented by four spaces. A line that is not indented is outside the loop and runs once, after it.
 
+Inside either kind of loop, `break` ends the loop at once, and the program carries on with the first line after it.
+
 ## Try it
 
 In the `src` folder, start a notebook called `06_loops`.
@@ -50,7 +52,7 @@ for letter in "Harsha":
     print(letter)
 ```
 
-You see `A`, `s`, `h`, `a`, one per line.
+You see `H`, `a`, `r`, `s`, `h`, `a`, one per line.
 
 A variable can change each time round. This adds up the numbers 1 to 5:
 
@@ -85,6 +87,17 @@ print("Welcome")
 
 Type a wrong password a few times, then `python`. It asks again after every wrong answer, and prints `Welcome` once you get it right.
 
+Use `break` to stop a loop early. This prints the letters of a name, but stops at the space:
+
+```python
+for letter in "Harsha Rao":
+    if letter == " ":
+        break
+    print(letter)
+```
+
+You see `H`, `a`, `r`, `s`, `h`, `a`, one per line. When `letter` is a space, `break` ends the loop, so `Rao` is never printed.
+
 ## Build it
 
 In a new cell:
@@ -103,10 +116,11 @@ Answer `7`. You see the 7 times table, from `7 x 1 = 7` to `7 x 10 = 70`.
 2. Ask for a number and print the total of the numbers from 1 up to it.
 3. Print the numbers from 5 down to 1 with a `while` loop.
 4. Remove the indent from the `print` line in a `for` loop and run it. Read the error.
+5. Loop over `range(1, 100)` and print the first number that divides evenly by both 4 and 6. Then stop the loop with `break`.
 
 ## Left out on purpose
 
-We didn't cover loops inside loops or stopping a loop early.
+We didn't cover loops inside loops or skipping to the next pass.
 
 ## Stuck?
 
@@ -115,6 +129,9 @@ The lines under the first line of the loop need to be indented by four spaces.
 
 **`SyntaxError`**
 Check that the `for` or `while` line ends with a colon.
+
+**`SyntaxError: 'break' outside loop`**
+`break` only works inside a `for` or `while` loop. Check that it is indented under one.
 
 **My `for` loop stops one short.**
 `range` does not include its stop number. To get `1` to `10`, use `range(1, 11)`.

@@ -10,7 +10,7 @@ marks = [72, 85, 90]
 
 Each value has a position number, called its **index**, and the first index is `0`, not `1`. `marks[0]` is `72`, and `marks[2]` is `90`. A negative index counts from the end: `marks[-1]` is the last value.
 
-A list can change: you can add values, replace them, and loop over them. Its type is `list`.
+A list can change: you can add values, replace them, remove them, and loop over them. Its type is `list`.
 
 ## Try it
 
@@ -91,15 +91,32 @@ for name in names:
     print(f"Hello, {name}!")
 ```
 
+Take values out of a list. `remove` takes out the first value equal to the one you give. `pop` takes out the value at a position and gives it back to you. `pop()` takes the last value, and `pop(0)` takes the first:
+
+```python
+tasks = ["buy milk", "call Ravi", "study"]
+tasks.remove("call Ravi")
+print(tasks)
+last = tasks.pop()
+print(last)
+print(tasks)
+first = tasks.pop(0)
+print(first)
+print(tasks)
+```
+
+You see `['buy milk', 'study']`, `study`, `['buy milk']`, `buy milk` and `[]`.
+
 ## Exercise
 
 1. Make a list of five names and print each name with its length.
 2. Start with an empty list, `[]`, append three numbers to it, and print their total.
 3. Run `print(marks[10])` and read the error.
+4. Start with `["a", "b", "c", "d"]`. Remove `"b"`, pop the last value, then print the list and the value you popped.
 
 ## Left out on purpose
 
-We didn't cover cutting out part of a list, removing values, sorting, or lists inside lists. Those come when a project needs them.
+We didn't cover cutting out part of a list, sorting, or lists inside lists. Those come when a project needs them.
 
 ## Stuck?
 
@@ -111,6 +128,12 @@ Indexes start at `0`. The first value is `marks[0]`.
 
 **`TypeError: list indices must be integers or slices, not str`**
 You used text where a number belongs. Use a whole number for the index.
+
+**`ValueError: list.remove(x): x not in list`**
+The value you asked `remove` to take out isn't in the list. Check the spelling, or test with `in` first.
+
+**`IndexError: pop from empty list`**
+There is nothing left to pop. Check `len` first.
 
 **`NameError`**
 The cell that creates the list hasn't been run. Run it first.
