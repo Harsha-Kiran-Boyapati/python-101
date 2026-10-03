@@ -19,7 +19,7 @@ with open("data/notes.txt", "w") as file:
 
 `file.write` puts text into the file, and `\n` starts a new line. `file.read()` gives back all the text in the file.
 
-A file name on its own, like `"data/notes.txt"`, means a file in the folder the program runs from. `"data/notes.txt"` means a file called `notes.txt` inside the `data` folder, which sits in that folder.
+A file name on its own, like `"notes.txt"`, means a file in the folder the program runs from. `"data/notes.txt"` means a file called `notes.txt` inside the `data` folder, which sits in that folder.
 
 ## Try it
 
