@@ -2,9 +2,7 @@
 
 ## The idea
 
-Until now your programs have been **clients**: they asked other servers for data. Now you write the **server**. A server is a program that waits for requests and sends back responses.
-
-FastAPI is a package for writing one. In FastAPI, an **endpoint** is an address on your server that runs a function:
+In Lesson 22 you called a to-do API that runs on someone else's server. FastAPI is a package for writing a server like that yourself. In FastAPI, an **endpoint** is an address on your server that runs a function:
 
 ```python
 @app.get("/")
