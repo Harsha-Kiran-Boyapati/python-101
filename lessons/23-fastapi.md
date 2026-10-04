@@ -68,6 +68,48 @@ curl http://127.0.0.1:8000/about
 
 You see `{"name":"Harsha","town":"Anantapur"}`.
 
+An address can carry a value. Put a name in curly brackets in the path, and give the function a parameter with the same name. This is a **path parameter**:
+
+```python
+@app.get("/hello/{name}")
+def hello(name):
+    return {"message": f"Hello, {name}!"}
+```
+
+Save the file and request it:
+
+```bash
+curl http://127.0.0.1:8000/hello/Harsha
+```
+
+You see `{"message":"Hello, Harsha!"}`. Whatever you type where `{name}` is becomes the argument `name`.
+
+Add a type hint and FastAPI checks the value too. Python ignores type hints, as Lesson 20 said, but FastAPI reads them:
+
+```python
+@app.get("/square/{number}")
+def square(number: int):
+    return {"number": number, "square": number * number}
+```
+
+```bash
+curl http://127.0.0.1:8000/square/7
+```
+
+You see `{"number":7,"square":49}`. Now give it something that isn't a whole number:
+
+```bash
+curl http://127.0.0.1:8000/square/abc
+```
+
+You see a `422` response. The status means the request reached the server but the value wasn't acceptable. The body names the problem:
+
+```
+{"detail":[{"type":"int_parsing","loc":["path","number"],"msg":"Input should be a valid integer, unable to parse string as an integer","input":"abc"}]}
+```
+
+`loc` says where the bad value was, `["path","number"]`, and `msg` says what was wrong. Your function never ran.
+
 Your server can be called from Python too. With the server still running, create a file in the `src` folder called `23_ask_server.py` and type:
 
 ```python
@@ -89,13 +131,14 @@ To stop the server, click in its terminal and press **Ctrl + C**.
 
 ## Exercise
 
-1. Add a `/hello` endpoint that returns a greeting.
+1. Add a `/double/{number}` endpoint that returns the number doubled, and request it with `curl`.
 2. Add a `/numbers` endpoint that returns `{"numbers": [1, 2, 3]}`, and request it with `curl`.
 3. Request an address that doesn't exist, such as `/nothing`, and read the response.
+4. Remove `: int` from `square` and request `/square/7`. Read the error in the server's terminal, then put it back.
 
 ## Left out on purpose
 
-We didn't cover sending data to your server, putting values in the address, or running a server for other people to use. Those come in the next lessons.
+We didn't cover sending data to your server, values after a `?` in the address, or running a server for other people to use.
 
 ## Stuck?
 
@@ -116,4 +159,4 @@ The address doesn't match any endpoint. Check the spelling of the path.
 
 ---
 
-Next: Lesson 24
+Next: [Lesson 24: Models](24-models.md)

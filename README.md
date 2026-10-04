@@ -30,5 +30,8 @@ This repo is the **reference**: it shows what your `python-101` folder should lo
 - [Lesson 21: HTTP](lessons/21-http.md)
 - [Lesson 22: Requests](lessons/22-requests.md)
 - [Lesson 23: FastAPI](lessons/23-fastapi.md)
+- [Lesson 24: Models](lessons/24-models.md)
+- [Lesson 25: To-do API](lessons/25-todo-api.md)
+- [Lesson 26: Saving to a file](lessons/26-saving-to-a-file.md)
 
 More lessons are coming.
