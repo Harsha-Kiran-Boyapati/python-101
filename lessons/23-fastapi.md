@@ -34,10 +34,10 @@ def home():
     return {"message": "Hello from my server"}
 ```
 
-Run it from a terminal in your `src` folder:
+Run it from a terminal in your project folder:
 
 ```bash
-uv run fastapi dev 23_server.py
+uv run fastapi dev src/23_server.py
 ```
 
 You see a line saying the server started at `http://127.0.0.1:8000`, and another giving the address of its documentation. **Keep this terminal open.** It is your server, and closing it stops it.
@@ -77,10 +77,10 @@ response = requests.get("http://127.0.0.1:8000/about")
 print(response.json())
 ```
 
-Run it from the second terminal, in your `src` folder:
+Run it from the second terminal:
 
 ```bash
-uv run 23_ask_server.py
+uv run src/23_ask_server.py
 ```
 
 You see `{'name': 'Harsha', 'town': 'Anantapur'}`. This is the same `requests` code as Lesson 22, now talking to your own server.

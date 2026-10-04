@@ -167,7 +167,7 @@ In the `src` folder, create a new file called `16_contacts.py` and type:
 import json
 
 try:
-    with open("../data/contacts.json") as file:
+    with open("data/contacts.json") as file:
         contacts = json.load(file)
 except FileNotFoundError:
     contacts = []
@@ -176,7 +176,7 @@ name = input("Name: ")
 town = input("Town: ")
 contacts.append({"name": name, "town": town})
 
-with open("../data/contacts.json", "w") as file:
+with open("data/contacts.json", "w") as file:
     json.dump(contacts, file)
 
 print(f"{len(contacts)} contacts saved:")
@@ -184,10 +184,10 @@ for contact in contacts:
     print(contact["name"], "from", contact["town"])
 ```
 
-Run it from a terminal in your `src` folder:
+Run it:
 
 ```bash
-uv run 16_contacts.py
+uv run src/16_contacts.py
 ```
 
 Answer `Harsha` and `Anantapur`. You see `1 contacts saved:` and `Harsha from Anantapur`. Run it again with `Ravi` and `Kadapa`, and you see both contacts.

@@ -103,10 +103,10 @@ else:
     print("Not found")
 ```
 
-Save it and run it from a terminal in your `src` folder:
+Save it and run it:
 
 ```bash
-uv run 22_todos.py
+uv run src/22_todos.py
 ```
 
 Answer `3`. You see `fugiat veniam minus`. Run it again with `99999` and you see `Not found`.

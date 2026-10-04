@@ -14,7 +14,7 @@ A **notebook** is a page made of **cells**. You type code into a cell, press **C
    uv run jupyter notebook
    ```
 
-3. Your web browser opens with a list of the files in your `src` folder. If it doesn't open, copy the link that starts with `http://localhost` from the terminal into your browser.
+3. Your web browser opens with a list of the files in your `python-101` folder. If it doesn't open, copy the link that starts with `http://localhost` from the terminal into your browser.
 
 **Keep that terminal open.** It is what's running Jupyter Notebook. If you close it, the notebook stops.
 

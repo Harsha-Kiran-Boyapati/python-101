@@ -126,10 +126,10 @@ print(double(21))
 print(double("21"))
 ```
 
-Run it from a terminal in your `src` folder:
+Run it:
 
 ```bash
-uv run 20_hints.py
+uv run src/20_hints.py
 ```
 
 You see `42`, then `2121`. The second call breaks the hint, and Python doesn't mind: `"21" * 2` repeats the text.
@@ -137,13 +137,13 @@ You see `42`, then `2121`. The second call breaks the hint, and Python doesn't m
 A tool called **mypy** reads the hints and finds this mistake without running the program. Run it:
 
 ```bash
-uv run --with mypy mypy 20_hints.py
+uv run --with mypy mypy src/20_hints.py
 ```
 
 The first time, uv downloads mypy. You see a line like:
 
 ```
-20_hints.py:5: error: Argument 1 to "double" has incompatible type "str"; expected "int"
+src/20_hints.py:5: error: Argument 1 to "double" has incompatible type "str"; expected "int"  [arg-type]
 ```
 
 It names the file, the line, and what is wrong. Delete the last line of the program and run mypy again. This time you see `Success: no issues found in 1 source file`.
@@ -166,7 +166,7 @@ We didn't cover hints for functions passed as values, older ways of writing `int
 That is expected. Python ignores type hints when it runs. Use mypy to check them.
 
 **`mypy: command not found`**
-Run it through uv: `uv run --with mypy mypy 20_hints.py`.
+Run it through uv: `uv run --with mypy mypy src/20_hints.py`.
 
 **`error: Missing return statement`**
 The function says it returns a value but some path doesn't. Add a `return`, or change the hint to `-> None`.

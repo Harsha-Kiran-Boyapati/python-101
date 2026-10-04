@@ -98,10 +98,10 @@ show_age(15)
 show_age(-5)
 ```
 
-Run it from a terminal in your `src` folder:
+Run it:
 
 ```bash
-uv run 09_traceback.py
+uv run src/09_traceback.py
 ```
 
 You see `Age is 15`, then a traceback. On the `File` lines, the path is wherever the file is on your computer:
@@ -175,7 +175,7 @@ while again == "y":
 
 When the guess is `None`, the loop's condition `guess != secret` is still true, so the game asks again. The checks inside `if guess is not None:` are skipped, so a bad entry is not counted as a guess.
 
-Run it with `uv run 09_safe_guess.py` and type letters when it asks for a guess. The game says so and asks again, instead of crashing.
+Run it with `uv run src/09_safe_guess.py` and type letters when it asks for a guess. The game says so and asks again, instead of crashing.
 
 ## Exercise
 

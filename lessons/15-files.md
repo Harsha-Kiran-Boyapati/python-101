@@ -84,23 +84,25 @@ You see `No such file yet`.
 
 ## Build it
 
+A notebook runs from the folder it is saved in, `src`, so the notebook wrote `../data/notes.txt`. A program run with `uv run` runs from the folder you typed the command in, `python-101`, so a program writes `data/my_notes.txt`.
+
 In the `src` folder, create a new file called `15_notes.py` and type:
 
 ```python
 note = input("Write a note: ")
-with open("../data/my_notes.txt", "a") as file:
+with open("data/my_notes.txt", "a") as file:
     file.write(note + "\n")
 
 print("All notes:")
-with open("../data/my_notes.txt") as file:
+with open("data/my_notes.txt") as file:
     for line in file:
         print(line.strip())
 ```
 
-Run it from a terminal in your `src` folder:
+Run it:
 
 ```bash
-uv run 15_notes.py
+uv run src/15_notes.py
 ```
 
 Type a note. You see `All notes:` and your note. Run it again with another note, and you see both. The notes stay in `my_notes.txt` in your `data` folder between runs.
