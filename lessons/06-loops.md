@@ -14,7 +14,9 @@ A `while` loop repeats code for as long as a condition is true. It uses the same
 
 As with `if`, the first line of a loop ends with a colon, and the lines that repeat go under it, indented by four spaces. A line that is not indented is outside the loop and runs once, after it.
 
-Inside either kind of loop, `break` ends the loop at once, and the program carries on with the first line after it.
+Inside either kind of loop, `break` ends the loop at once, and the program carries on with the first line after it. `continue` ends only the current pass: the loop skips the rest of its lines and goes on to the next pass.
+
+`while True` is a loop whose condition is always true, so it never ends by itself. It ends only when a `break` inside it runs. You use it when you need to do something first, such as asking a question, before you can decide whether to stop.
 
 ## Try it
 
@@ -98,6 +100,29 @@ for letter in "Harsha Kiran":
 
 You see `H`, `a`, `r`, `s`, `h`, `a`, one per line. When `letter` is a space, `break` ends the loop, so `Kiran` is never printed.
 
+Use `continue` to skip one pass instead of stopping. This prints every letter except the space:
+
+```python
+for letter in "Harsha Kiran":
+    if letter == " ":
+        continue
+    print(letter)
+```
+
+You see `H`, `a`, `r`, `s`, `h`, `a`, `K`, `i`, `r`, `a`, `n`, one per line. When `letter` is a space, `continue` jumps back to the top of the loop for the next letter, so `print` is skipped for that pass only.
+
+The password check again, this time with `while True`:
+
+```python
+while True:
+    password = input("Password? ")
+    if password == "python":
+        break
+print("Welcome")
+```
+
+It behaves as before. The earlier version had to set `password` to an empty string before the loop, only so the condition had something to check the first time. Here the loop asks first, then decides, and `break` ends it. When the question has to be asked before the answer can be judged, this is the simpler shape.
+
 ## Build it
 
 In a new cell:
@@ -117,10 +142,12 @@ Answer `7`. You see the 7 times table, from `7 x 1 = 7` to `7 x 10 = 70`.
 3. Print the numbers from 5 down to 1 with a `while` loop.
 4. Remove the indent from the `print` line in a `for` loop and run it. Read the error.
 5. Loop over `range(1, 100)` and print the first number that divides evenly by both 4 and 6. Then stop the loop with `break`.
+6. Print the numbers from 1 to 10, skipping the multiples of 3, using `continue`.
+7. Write a `while True` loop that asks for a number and prints its square, and stops when you type `0`.
 
 ## Left out on purpose
 
-We didn't cover loops inside loops or skipping to the next pass.
+We didn't cover loops inside loops.
 
 ## Stuck?
 
@@ -130,8 +157,8 @@ The lines under the first line of the loop need to be indented by four spaces.
 **`SyntaxError`**
 Check that the `for` or `while` line ends with a colon.
 
-**`SyntaxError: 'break' outside loop`**
-`break` only works inside a `for` or `while` loop. Check that it is indented under one.
+**`SyntaxError: 'break' outside loop` or `'continue' not properly in loop`**
+`break` and `continue` only work inside a `for` or `while` loop. Check that they are indented under one.
 
 **My `for` loop stops one short.**
 `range` does not include its stop number. To get `1` to `10`, use `range(1, 11)`.

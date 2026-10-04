@@ -57,6 +57,27 @@ print(response.status_code)
 
 You see `404`.
 
+A request can carry extra information in **headers**, which you met on responses in Lesson 21. Real APIs use a header to tell who is asking. `headers=` takes a dictionary. `httpbin.org` is another practice server, which sends back what it received, so you can see the header arrive:
+
+```python
+response = requests.get("https://httpbin.org/headers", headers={"Authorization": "Bearer my-secret-key"})
+print(response.status_code)
+print(response.json()["headers"]["Authorization"])
+```
+
+You see `200` and `Bearer my-secret-key`. `Authorization` is the usual name for the header that carries a key or password, and `Bearer` followed by the key is the usual form. Treat any real key like a password: keep it out of your code, and never share it.
+
+A request can also be slow, or never answered. Without a limit, `requests` waits as long as it takes. `timeout=` sets the limit, in seconds, and a request that takes longer raises an error. Catch the error as in Lesson 9. A limit of a thousandth of a second is too short for any server:
+
+```python
+try:
+    requests.get("https://jsonplaceholder.typicode.com/todos/1", timeout=0.001)
+except requests.exceptions.RequestException as error:
+    print("Failed:", type(error).__name__)
+```
+
+You see `Failed: ConnectTimeout`. `requests.exceptions.RequestException` covers every way a request can fail: a timeout, a lost connection, a server that cannot be reached. In a real program, give each request a `timeout` of several seconds, so that one stuck request cannot freeze everything.
+
 Now send data. `requests.post` sends a `POST`. Its `json=` takes a dictionary, turns it into JSON and sends it as the body of the request. It also sets the `content-type` header to `application/json`, so the server knows how to read the body:
 
 ```python
@@ -117,10 +138,12 @@ Answer `3`. You see `fugiat veniam minus`. Run it again with `99999` and you see
 2. Count how many of the `200` to-do items have `userId` equal to `1`.
 3. Request a to-do number that doesn't exist, and print its status code.
 4. Send a `POST` with a to-do of your own, and print the `id` the server gives it.
+5. Send a request to `https://httpbin.org/headers` with a header of your own, such as `{"X-Name": "Harsha"}`, and print the headers the server received.
+6. Request a to-do with `timeout=5`, and wrap it in `try` and `except` so that the program prints `Could not reach the server` when the request fails. Turn off your Wi-Fi and run it again.
 
 ## Left out on purpose
 
-We didn't cover extra information a request can carry, or handling a lost internet connection. Those come when a project needs them.
+We didn't cover sending files, cookies or logging in with a username and password. Those come when a project needs them.
 
 ## Stuck?
 
@@ -129,6 +152,9 @@ Run `uv add requests` in a terminal inside your project folder. See Lesson 14.
 
 **`ConnectionError`**
 Your laptop can't reach the server. Check your internet connection and the spelling of the URL.
+
+**`ConnectTimeout` or `ReadTimeout`**
+The server did not answer within the `timeout` you set. Raise it, and check your internet connection.
 
 **`KeyError`**
 The dictionary has no key with that name. Print the dictionary to see the keys.
